@@ -378,7 +378,19 @@ export function toPublicProduct(product: Product): PublicProduct {
     reviewNotes: _reviewNotes,
     ...publicFields
   } = product;
-  return publicFields;
+  const priceNeedsReview =
+    typeof product.priceCents === "number" &&
+    typeof product.supplierReferencePriceCents === "number" &&
+    product.priceCents < product.supplierReferencePriceCents / 2;
+
+  if (!priceNeedsReview) return publicFields;
+
+  return {
+    ...publicFields,
+    priceCents: null,
+    promoPriceCents: null,
+    availability: "PENDING_VALIDATION",
+  };
 }
 
 export async function getPublishedProducts(): Promise<PublicProduct[]> {

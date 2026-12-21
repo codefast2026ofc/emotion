@@ -6,6 +6,7 @@ import Link from "next/link";
 import { CreditCard, MessageCircle, Plus, QrCode, ShieldAlert } from "lucide-react";
 import { useCart } from "@/components/CartProvider";
 import { formatBRL, formatCep, formatCpf, formatPhone } from "@/lib/format";
+import type { ShippingQuoteOption } from "@/types/store";
 
 interface OrderBumpItem {
   productId: string;
@@ -91,6 +92,9 @@ export default function CheckoutPage() {
   const [cep, setCep] = useState("");
   const [loadingCep, setLoadingCep] = useState(false);
   const [cepError, setCepError] = useState<string | null>(null);
+  const [shippingOptions, setShippingOptions] = useState<ShippingQuoteOption[]>([]);
+  const [selectedCarrier, setSelectedCarrier] = useState<string | null>(null);
+  const [shippingLoading, setShippingLoading] = useState(false);
   const [street, setStreet] = useState("");
   const [number, setNumber] = useState("");
   const [complement, setComplement] = useState("");
@@ -99,6 +103,49 @@ export default function CheckoutPage() {
   const [state, setState] = useState("");
   const [couponCode, setCouponCode] = useState("");
   const [paymentMethod, setPaymentMethod] = useState<"PIX" | "CARD">("PIX");
+
+  const quoteItems = useMemo(
+    () => items.map(({ productId, quantity }) => ({ productId, quantity })),
+    [items]
+  );
+
+  useEffect(() => {
+    const digits = cep.replace(/\D/g, "");
+    setShippingOptions([]);
+    setSelectedCarrier(null);
+    if (digits.length !== 8 || quoteItems.length === 0) return;
+
+    let cancelled = false;
+    setShippingLoading(true);
+    fetch("/api/shipping/quote", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ cep: digits, items: quoteItems }),
+    })
+      .then(async (response) => {
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error || "Falha ao calcular frete.");
+        return data;
+      })
+      .then((data) => {
+        if (cancelled) return;
+        const options = Array.isArray(data.options) ? data.options : [];
+        setShippingOptions(options);
+        setSelectedCarrier(options[0]?.carrier ?? null);
+      })
+      .catch(() => {
+        if (!cancelled) setShippingOptions([]);
+      })
+      .finally(() => {
+        if (!cancelled) setShippingLoading(false);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [cep, quoteItems]);
+
+  const selectedShipping = shippingOptions.find((option) => option.carrier === selectedCarrier) ?? null;
 
   useEffect(() => {
     const digits = cep.replace(/\D/g, "");
@@ -217,6 +264,7 @@ export default function CheckoutPage() {
           couponCode: couponCode.trim() || null,
           paymentMethod,
           installments: paymentMethod === "CARD" ? 1 : undefined,
+          selectedCarrier,
         }),
       });
 
@@ -482,6 +530,28 @@ export default function CheckoutPage() {
                   {cepError && (
                     <p className="text-xs text-red-700 mt-1">{cepError}</p>
                   )}
+                  {shippingLoading && (
+                    <p className="text-xs text-[#0066ff] mt-1">Calculando opções de entrega...</p>
+                  )}
+                  {shippingOptions.length > 0 && (
+                    <label className="block text-sm font-medium text-[#0a0a0a] mt-3">
+                      Opção de entrega
+                      <select
+                        value={selectedCarrier ?? ""}
+                        onChange={(event) => setSelectedCarrier(event.target.value)}
+                        className="input-field mt-1 bg-white"
+                      >
+                        {shippingOptions.map((option) => (
+                          <option key={option.carrier} value={option.carrier}>
+                            {option.service} · {formatBRL(option.priceCents)}
+                          </option>
+                        ))}
+                      </select>
+                      <span className="block text-xs font-normal text-[#667085] mt-1">
+                        Prazo de entrega confirmado após o pedido.
+                      </span>
+                    </label>
+                  )}
                 </div>
                 <div className="sm:col-span-4">
                   <label className="block text-sm font-medium text-[#0a0a0a] mb-1">
@@ -719,29 +789,32 @@ export default function CheckoutPage() {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-[#525866]">Frete</span>
-                  <span className="text-[#525866]">A calcular</span>
+                  <span className="text-[#525866]">
+                    {selectedShipping ? formatBRL(selectedShipping.priceCents) : "A calcular"}
+                  </span>
                 </div>
                 <div className="flex justify-between pt-3 border-t border-[#e4e7ec] text-base font-semibold text-[#0a0a0a]">
                   <span>Total parcial</span>
-                  <span>{formatBRL(subtotalCents)}</span>
+                  <span>{formatBRL(subtotalCents + (selectedShipping?.priceCents ?? 0))}</span>
                 </div>
               </div>
 
               <div className="flex items-center gap-2.5 text-xs text-[#525866]">
                 <QrCode size={16} className="text-[#0066ff] shrink-0" />
-                <p>O total final e o frete serão confirmados antes da cobrança.</p>
+                <p>Frete calculado para o CEP informado; prazo será confirmado após o pedido.</p>
               </div>
 
-              <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-md p-3">
-                A cotação de entrega ainda não está disponível para este pedido.
-                Nenhuma cobrança será feita até o frete ser calculado.
-              </p>
+              {!selectedShipping && (
+                <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-md p-3">
+                  Informe um CEP válido para consultar as opções de entrega.
+                </p>
+              )}
               <button
                 type="submit"
-                disabled
-                className="btn-primary w-full py-4 text-base opacity-50 cursor-not-allowed"
+                disabled={submitting || !selectedShipping}
+                className="btn-primary w-full py-4 text-base disabled:opacity-50 disabled:cursor-not-allowed"
               >
-                Frete necessário para continuar
+                {submitting ? "Validando pedido..." : !selectedShipping ? "Frete necessário para continuar" : paymentMethod === "PIX" ? `Continuar com Pix · ${formatBRL(subtotalCents + selectedShipping.priceCents)}` : "Solicitar link de cartão"}
               </button>
             </div>
           </aside>

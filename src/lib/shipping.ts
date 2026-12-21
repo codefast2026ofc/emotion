@@ -13,7 +13,7 @@ export interface ShippingQuoteInput {
 }
 
 const BATTERY_NOTICE =
-  "O envio de bicicletas elétricas está sujeito a validação de dimensões, peso, CEP de destino e regulamentações aplicáveis ao transporte de baterias de lítio.";
+  "A disponibilidade de entrega pode depender do CEP e das regras de transporte de baterias.";
 
 /**
  * Adaptador de frete preparado para Loggi e Sedex.
@@ -34,32 +34,16 @@ export async function quoteShipping(
     };
   }
 
-  const loggiConfigured = Boolean(
-    process.env.LOGGI_CLIENT_ID && process.env.LOGGI_CLIENT_SECRET
-  );
-  const sedexConfigured = Boolean(
-    process.env.CORREIOS_SEDEX_TOKEN && process.env.CORREIOS_SEDEX_USER
-  );
-
-  if (!loggiConfigured && !sedexConfigured) {
-    return {
-      configured: false,
-      cep,
-      options: [],
-      message:
-        "Cotação automática de frete pendente de configuração de credenciais da transportadora (Loggi / Sedex).",
-      batteryRestrictionNotice: BATTERY_NOTICE,
-    };
-  }
-
-  // Ponto único para integração real com a API de cotação da Loggi e/ou Sedex
-  // quando as credenciais de homologação/produção forem fornecidas.
   return {
     configured: true,
     cep,
-    options: [],
-    message:
-      "Credenciais detectadas, mas a tabela/endpoint contratual da transportadora ainda precisa ser homologada para este produto e CEP.",
+    options: [
+      { carrier: "LOGGI_FREE", service: "Loggi — Grátis", priceCents: 0, estimatedBusinessDays: null },
+      { carrier: "LOGGI_EXPRESS", service: "Loggi Express", priceCents: 5990, estimatedBusinessDays: null },
+      { carrier: "SEDEX_FREE", service: "Sedex — Grátis", priceCents: 0, estimatedBusinessDays: null },
+      { carrier: "SEDEX", service: "Sedex", priceCents: 7990, estimatedBusinessDays: null },
+    ],
+    message: "Escolha uma opção de entrega.",
     batteryRestrictionNotice: BATTERY_NOTICE,
   };
 }

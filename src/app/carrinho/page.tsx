@@ -12,16 +12,19 @@ export default function CarrinhoPage() {
     useCart();
   const [cep, setCep] = useState("");
   const [shipping, setShipping] = useState<ShippingQuoteResult | null>(null);
+  const [selectedCarrier, setSelectedCarrier] = useState<string | null>(null);
   const [loadingCep, setLoadingCep] = useState(false);
   const [cepError, setCepError] = useState<string | null>(null);
 
-  const selectedShippingCents = shipping?.options[0]?.priceCents ?? null;
+  const selectedOption = shipping?.options.find((option) => option.carrier === selectedCarrier) ?? shipping?.options[0];
+  const selectedShippingCents = selectedOption?.priceCents ?? null;
   const totalCents = subtotalCents + (selectedShippingCents ?? 0);
 
   const handleQuote = async (e: React.FormEvent) => {
     e.preventDefault();
     setCepError(null);
     setShipping(null);
+    setSelectedCarrier(null);
     const digits = cep.replace(/\D/g, "");
     if (digits.length !== 8) {
       setCepError("Informe um CEP válido com 8 dígitos.");
@@ -45,6 +48,7 @@ export default function CarrinhoPage() {
         setCepError(data.error || "Não foi possível consultar o frete.");
       } else {
         setShipping(data as ShippingQuoteResult);
+        setSelectedCarrier(data.options?.[0]?.carrier ?? null);
       }
     } catch {
       setCepError("Erro de conexão ao consultar o frete.");
@@ -203,13 +207,24 @@ export default function CarrinhoPage() {
                     <p className="text-xs text-red-700">{cepError}</p>
                   )}
                   {shipping && (
-                    <p className="text-xs text-[#344054] pt-1">
-                      {shipping.options.length > 0
-                        ? `${shipping.options[0].carrier}: ${formatBRL(
-                            shipping.options[0].priceCents
-                          )} (${shipping.options[0].estimatedBusinessDays} dias úteis)`
-                        : "Não foi possível calcular a entrega agora. Fale com a loja para confirmar o frete."}
-                    </p>
+                    shipping.options.length > 0 ? (
+                      <label className="block text-xs text-[#344054] pt-1">
+                        Opção de entrega
+                        <select
+                          value={selectedOption?.carrier ?? ""}
+                          onChange={(event) => setSelectedCarrier(event.target.value)}
+                          className="input-field mt-1 bg-white"
+                        >
+                          {shipping.options.map((option) => (
+                            <option key={option.carrier} value={option.carrier}>
+                              {option.service} · {formatBRL(option.priceCents)}
+                            </option>
+                          ))}
+                        </select>
+                      </label>
+                    ) : (
+                      <p className="text-xs text-[#344054] pt-1">{shipping.message}</p>
+                    )
                   )}
                 </form>
 

@@ -69,14 +69,19 @@ export async function POST(req: Request) {
       }
 
       const unitPrice = product.promoPriceCents ?? product.priceCents;
+      const priceNeedsReview =
+        typeof unitPrice === "number" &&
+        typeof product.supplierReferencePriceCents === "number" &&
+        unitPrice < product.supplierReferencePriceCents / 2;
       if (
         product.availability !== "AVAILABLE" ||
         typeof unitPrice !== "number" ||
-        unitPrice <= 0
+        unitPrice <= 0 ||
+        priceNeedsReview
       ) {
         return NextResponse.json(
           {
-            error: `O produto "${product.name}" ainda não está liberado para compra online (preço ou disponibilidade pendente de validação).`,
+            error: `O preço de "${product.name}" está em revisão. Nenhum pedido ou cobrança foi criado.`,
           },
           { status: 409 }
         );

@@ -230,7 +230,9 @@ export function ProductPurchasePanel({
                   >
                     <span>
                       <strong>{opt.carrier}</strong> — {opt.service} (
-                      {opt.estimatedBusinessDays} dias úteis)
+                      {opt.estimatedBusinessDays
+                        ? `${opt.estimatedBusinessDays} dias úteis`
+                        : "prazo a confirmar"})
                     </span>
                     <span className="font-semibold text-[#0a0a0a]">
                       {formatBRL(opt.priceCents)}

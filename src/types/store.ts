@@ -238,7 +238,7 @@ export interface ShippingQuoteOption {
   carrier: string;
   service: string;
   priceCents: number;
-  estimatedBusinessDays: number;
+  estimatedBusinessDays: number | null;
   notes?: string;
 }
 
