@@ -16,7 +16,7 @@ export async function GET(request: Request) {
   const clientId = process.env.GOOGLE_CLIENT_ID;
   const clientSecret = process.env.GOOGLE_CLIENT_SECRET;
   if (!clientId || !clientSecret) return fail("google-setup");
-  const callback = `${url.origin}/api/customer-auth/google/callback`;
+  const callback = `${process.env.NEXT_PUBLIC_SITE_URL || "https://emotionbr.com"}/api/customer-auth/google/callback`;
   try {
     const tokenResponse = await fetch("https://oauth2.googleapis.com/token", {
       method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
