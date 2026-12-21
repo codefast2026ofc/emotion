@@ -138,10 +138,20 @@ export async function POST(req: Request) {
         )
       : undefined;
 
-    const shippingCents = matchedOption ? matchedOption.priceCents : null;
+    if (!matchedOption) {
+      return NextResponse.json(
+        {
+          error:
+            "Ainda não conseguimos calcular a entrega para este CEP. Nenhum pedido ou cobrança foi criado. Fale com a loja para confirmar o frete.",
+        },
+        { status: 503 }
+      );
+    }
+
+    const shippingCents = matchedOption.priceCents;
     const totalCents = Math.max(
       0,
-      subtotalCents - discountCents + (shippingCents ?? 0)
+      subtotalCents - discountCents + shippingCents
     );
 
     const now = new Date().toISOString();

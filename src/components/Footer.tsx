@@ -24,7 +24,7 @@ export function Footer({ logoLightSrc, company, whatsappHref }: FooterProps) {
             </p>
             <p className="text-xs text-neutral-500 leading-relaxed">
               {company.legalName}
-              {company.cnpj ? ` · CNPJ ${company.cnpj}` : " · CNPJ pendente de validação"}
+              {company.cnpj ? ` · CNPJ ${company.cnpj}` : ""}
             </p>
           </div>
 
@@ -135,21 +135,10 @@ export function Footer({ logoLightSrc, company, whatsappHref }: FooterProps) {
               Atendimento
             </h3>
             <div className="space-y-2.5 text-sm text-neutral-400">
-              {company.email ? (
-                <p>E-mail: {company.email}</p>
-              ) : (
-                <p>E-mail comercial: pendente de configuração</p>
-              )}
-              {company.phone ? (
-                <p>Telefone: {company.phone}</p>
-              ) : (
-                <p>Telefone: pendente de configuração</p>
-              )}
-              {company.businessHours ? (
-                <p>{company.businessHours}</p>
-              ) : (
-                <p>Horário de atendimento: pendente de definição</p>
-              )}
+              {company.email && <p>E-mail: {company.email}</p>}
+              {company.phone && <p>Telefone: {company.phone}</p>}
+              {company.address && <p>{company.address}</p>}
+              {company.businessHours && <p>{company.businessHours}</p>}
               {whatsappHref && (
                 <div className="pt-2">
                   <a
@@ -168,11 +157,11 @@ export function Footer({ logoLightSrc, company, whatsappHref }: FooterProps) {
 
         <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-neutral-500">
           <p>
-            © 1997-{year} {company.legalName}. Todos os direitos reservados.
+            © {year} {company.legalName}. Todos os direitos reservados.
           </p>
           <p>
-            Pagamento exclusivo via Pix e parcelamento em até 21x nos cartões
-            (processado via WhatsApp, com link exclusivo Mercado Pago).
+            Pix disponível no checkout. Para pagar com cartão, solicite um link
+            seguro à equipe pelo WhatsApp.
           </p>
         </div>
       </div>

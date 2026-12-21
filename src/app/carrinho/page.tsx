@@ -208,7 +208,7 @@ export default function CarrinhoPage() {
                         ? `${shipping.options[0].carrier}: ${formatBRL(
                             shipping.options[0].priceCents
                           )} (${shipping.options[0].estimatedBusinessDays} dias úteis)`
-                        : shipping.message}
+                        : "Não foi possível calcular a entrega agora. Fale com a loja para confirmar o frete."}
                     </p>
                   )}
                 </form>
@@ -225,7 +225,7 @@ export default function CarrinhoPage() {
                     <span className="text-[#0a0a0a]">
                       {selectedShippingCents !== null
                         ? formatBRL(selectedShippingCents)
-                        : "A confirmar no checkout"}
+                        : "A calcular antes da cobrança"}
                     </span>
                   </div>
                   <div className="flex justify-between pt-3 border-t border-[#e4e7ec] text-base font-semibold text-[#0a0a0a]">

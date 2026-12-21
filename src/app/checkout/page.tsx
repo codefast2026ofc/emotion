@@ -99,11 +99,6 @@ export default function CheckoutPage() {
   const [state, setState] = useState("");
   const [couponCode, setCouponCode] = useState("");
   const [paymentMethod, setPaymentMethod] = useState<"PIX" | "CARD">("PIX");
-  const [cardNumber, setCardNumber] = useState("");
-  const [cardHolder, setCardHolder] = useState("");
-  const [cardExpiry, setCardExpiry] = useState("");
-  const [cardCvv, setCardCvv] = useState("");
-  const [installments, setInstallments] = useState(1);
 
   useEffect(() => {
     const digits = cep.replace(/\D/g, "");
@@ -221,7 +216,7 @@ export default function CheckoutPage() {
           })),
           couponCode: couponCode.trim() || null,
           paymentMethod,
-          installments: paymentMethod === "CARD" ? installments : undefined,
+          installments: paymentMethod === "CARD" ? 1 : undefined,
         }),
       });
 
@@ -610,97 +605,11 @@ export default function CheckoutPage() {
               </div>
 
               {paymentMethod === "CARD" && (
-                <div className="p-4 sm:p-5 rounded-lg bg-[#f5f6f8] border border-[#e4e7ec] grid grid-cols-1 sm:grid-cols-6 gap-4">
-                  <div className="sm:col-span-6">
-                    <label className="block text-xs font-medium text-[#525866] mb-1">
-                      Número do cartão
-                    </label>
-                    <input
-                      required
-                      type="text"
-                      inputMode="numeric"
-                      maxLength={19}
-                      value={cardNumber}
-                      onChange={(e) =>
-                        setCardNumber(
-                          e.target.value
-                            .replace(/\D/g, "")
-                            .replace(/(\d{4})(?=\d)/g, "$1 ")
-                            .trim()
-                        )
-                      }
-                      placeholder="0000 0000 0000 0000"
-                      className="input-field bg-white"
-                    />
-                  </div>
-                  <div className="sm:col-span-6">
-                    <label className="block text-xs font-medium text-[#525866] mb-1">
-                      Nome impresso no cartão
-                    </label>
-                    <input
-                      required
-                      type="text"
-                      value={cardHolder}
-                      onChange={(e) =>
-                        setCardHolder(e.target.value.toUpperCase())
-                      }
-                      placeholder="NOME COMO NO CARTÃO"
-                      className="input-field bg-white"
-                    />
-                  </div>
-                  <div className="sm:col-span-2">
-                    <label className="block text-xs font-medium text-[#525866] mb-1">
-                      Validade
-                    </label>
-                    <input
-                      required
-                      type="text"
-                      inputMode="numeric"
-                      maxLength={5}
-                      value={cardExpiry}
-                      onChange={(e) => {
-                        const d = e.target.value.replace(/\D/g, "").slice(0, 4);
-                        setCardExpiry(
-                          d.length > 2 ? `${d.slice(0, 2)}/${d.slice(2)}` : d
-                        );
-                      }}
-                      placeholder="MM/AA"
-                      className="input-field bg-white"
-                    />
-                  </div>
-                  <div className="sm:col-span-2">
-                    <label className="block text-xs font-medium text-[#525866] mb-1">
-                      CVV
-                    </label>
-                    <input
-                      required
-                      type="password"
-                      inputMode="numeric"
-                      maxLength={4}
-                      value={cardCvv}
-                      onChange={(e) =>
-                        setCardCvv(e.target.value.replace(/\D/g, "").slice(0, 4))
-                      }
-                      placeholder="000"
-                      className="input-field bg-white"
-                    />
-                  </div>
-                  <div className="sm:col-span-2">
-                    <label className="block text-xs font-medium text-[#525866] mb-1">
-                      Parcelas
-                    </label>
-                    <select
-                      value={installments}
-                      onChange={(e) => setInstallments(Number(e.target.value))}
-                      className="input-field bg-white"
-                    >
-                      {Array.from({ length: 21 }, (_, i) => i + 1).map((n) => (
-                        <option key={n} value={n}>
-                          {n}x de {formatBRL(Math.round(subtotalCents / n))}
-                        </option>
-                      ))}
-                    </select>
-                  </div>
+                <div className="p-4 rounded-lg bg-[#f5f6f8] border border-[#e4e7ec] text-sm text-[#344054]">
+                  Você não precisa informar dados do cartão nesta página. Após
+                  validar o pedido e o frete, a equipe enviará pelo WhatsApp um
+                  link seguro de pagamento. Parcelas e condições serão exibidas
+                  no próprio link.
                 </div>
               )}
             </section>
@@ -799,7 +708,7 @@ export default function CheckoutPage() {
                   <span className="font-medium text-[#0a0a0a]">
                     {paymentMethod === "PIX"
                       ? "Pix (à vista)"
-                      : `Cartão (${installments}x)`}
+                      : "Cartão via link no WhatsApp"}
                   </span>
                 </div>
                 <div className="flex justify-between">
@@ -810,27 +719,29 @@ export default function CheckoutPage() {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-[#525866]">Frete</span>
-                  <span className="text-[#525866]">
-                    Validado com a transportadora
-                  </span>
+                  <span className="text-[#525866]">A calcular</span>
                 </div>
                 <div className="flex justify-between pt-3 border-t border-[#e4e7ec] text-base font-semibold text-[#0a0a0a]">
-                  <span>Total (sem frete)</span>
+                  <span>Total parcial</span>
                   <span>{formatBRL(subtotalCents)}</span>
                 </div>
               </div>
 
               <div className="flex items-center gap-2.5 text-xs text-[#525866]">
                 <QrCode size={16} className="text-[#0066ff] shrink-0" />
-                <p>Pagamento exclusivo via Pix.</p>
+                <p>O total final e o frete serão confirmados antes da cobrança.</p>
               </div>
 
+              <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-md p-3">
+                A cotação de entrega ainda não está disponível para este pedido.
+                Nenhuma cobrança será feita até o frete ser calculado.
+              </p>
               <button
                 type="submit"
-                disabled={submitting}
-                className="btn-primary w-full py-4 text-base"
+                disabled
+                className="btn-primary w-full py-4 text-base opacity-50 cursor-not-allowed"
               >
-                {submitting ? "Registrando pedido..." : "Confirmar pedido"}
+                Frete necessário para continuar
               </button>
             </div>
           </aside>
