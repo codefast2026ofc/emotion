@@ -90,7 +90,7 @@ export async function createPaymentIntent(
     };
   }
 
-  const webhookUrl = `${getSiteUrl()}/api/webhooks/masterfy`;
+  const notificationUrl = `${getSiteUrl()}/api/webhooks/masterfy`;
 
   try {
     const res = await fetch("https://api.masterfypagamentos.com/v1/payment", {
@@ -104,7 +104,7 @@ export async function createPaymentIntent(
         currency: "BRL",
         method: "PIX",
         description: `Pedido ${params.orderNumber} - E-MOTION`,
-        webhookUrl,
+        notificationUrl,
         externalRef: params.orderNumber,
         payer: {
           name: params.customer.fullName,
