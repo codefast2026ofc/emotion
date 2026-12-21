@@ -1,0 +1,1693 @@
+{
+  "company": {
+    "brandName": "E-MOTION",
+    "legalName": "Leonel Comercio de Bicicletas Eletricas e Acessorios LTDA",
+    "cnpj": null,
+    "stateRegistration": null,
+    "email": null,
+    "phone": null,
+    "whatsapp": null,
+    "address": null,
+    "businessHours": null,
+    "shippingPolicySummary": "Envio realizado por transportadora parceira diretamente do centro de distribuição do fornecedor autorizado. A disponibilidade de modalidade, prazo e valor depende de validação por CEP, dimensões, peso e restrições aplicáveis a baterias de íon-lítio."
+  },
+  "categories": [
+    {
+      "id": "cat-urbanas",
+      "slug": "urbanas",
+      "name": "Urbanas",
+      "description": "Bicicletas elétricas voltadas para deslocamentos diários na cidade.",
+      "active": true,
+      "order": 1
+    },
+    {
+      "id": "cat-dobraveis",
+      "slug": "dobraveis",
+      "name": "Dobráveis",
+      "description": "Modelos compactos para transporte combinado e armazenamento reduzido.",
+      "active": true,
+      "order": 2
+    },
+    {
+      "id": "cat-passeio",
+      "slug": "passeio-e-trilha",
+      "name": "Passeio e trilha",
+      "description": "Estrutura reforçada para diferentes tipos de pavimento e uso recreativo.",
+      "active": true,
+      "order": 3
+    },
+    {
+      "id": "cat-acessorios",
+      "slug": "acessorios",
+      "name": "Acessórios",
+      "description": "Itens complementares de segurança, transporte e manutenção (catálogo em expansão).",
+      "active": true,
+      "order": 4
+    },
+    {
+      "id": "cat-scooters",
+      "slug": "scooters-eletricas",
+      "name": "Scooters elétricas",
+      "description": "Scooters elétricas urbanas sujeitas à legislação de trânsito aplicável.",
+      "active": true,
+      "order": 5
+    }
+  ],
+  "products": [
+    {
+      "id": "28519aa6-4ea5-43c5-ae57-fa99f121650a",
+      "slug": "bicicleta-eletrica-caloi-mobylette-r20-aro-20-500w-azul-2026",
+      "sku": "4061",
+      "name": "Bicicleta Elétrica Caloi Mobylette R20 Aro 20 500W Azul 2026",
+      "categorySlug": "urbanas",
+      "shortDescription": "Explore a cidade com a Caloi Mobylette R20 elétrica, motor de 500W, bateria de alta autonomia e design moderno. Conforto e praticidade para deslocamentos urbanos em estilo único.",
+      "description": "Explore a cidade com a Caloi Mobylette R20 elétrica, motor de 500W, bateria de alta autonomia e design moderno. Conforto e praticidade para deslocamentos urbanos em estilo único.",
+      "priceCents": 8735,
+      "promoPriceCents": null,
+      "costCents": 307799,
+      "supplierReferencePriceCents": 512999,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicletas/bicicleta-eletrica-caloi-mobylette-r20-aro-20-500w-azul-2026",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho a partir do site público da Condor Bike. Validar autorização de uso de imagens/descrições, custo real de atacado, preço de venda E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": true,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Caloi",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eltrica_caloi_mobylette_r20_aro_20_500w_1_20261112170509_86802c70dbc2.jpg",
+          "alt": "Bicicleta Elétrica Caloi Mobylette R20 Aro 20 500W Azul 2026",
+          "isPrimary": true
+        }
+      ],
+      "specs": {
+        "powerWatts": 500,
+        "battery": null,
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": null,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:40:07.004Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "0880e86f-f0c6-4af0-958b-c3a6ac48a82d",
+      "slug": "bicicleta-eletrica-streetgo-20-s12",
+      "sku": "3397",
+      "name": "Bicicleta Eletrica Streetgo 20 S12",
+      "categorySlug": "urbanas",
+      "shortDescription": "StreetGo S12Um autopropelido (bicicleta com Acelerador e pedal assistido) que conta com um quadro em alumínio disponível em 5 cores, suspensão dianteira double crown, equipada com um motor potente de 750w de potência e 8",
+      "description": "StreetGo S12Um autopropelido (bicicleta com Acelerador e pedal assistido) que conta com um quadro em alumínio disponível em 5 cores, suspensão dianteira double crown, equipada com um motor potente de 750w de potência e 80Nm de torque, uma bateria de 48v, 15AH, 720Wh, freios Hidráulicos Shimano, transmissão Shimano Tourney de 7v mega ranger, Ciclocomputador LCD com 5 níveis de assistência, Acelerador no polegar direito, Farol Full Led, luz baixa e alta, buzina.Especificações Técnicas:Quadro: Lifestyle em Alumínio Modelo S12Suspensão dianteira: Double Crown Com Travel de 40mm em alumínio e legs de Aço.Suspensão Traseira: Não Possui.Motor: Cubo traseiro 750w 80NmBateria: 48v 15Ah, 720Wh SAMSUNG ou LGCiclocomputador: LCD com 5 Níveis de Assistência, indicador de carga de bateria e velocidadeFreios:  Hidráulico Shimano MT200 Com rotor de 180mmAcelerador: Polegar lado DireitoGuidão: Em alumínio Sgo StyleSup. Guidão: Em alumínio Ahead setManopla: ErgonômicaPedivela / Coroa: Em alumínio prowheel 44 dentes 152mmCorrente: KMCPneus: Chaoyang sand storm 20 x 4.0\"Paralamas: PlásticoFarol Dianteiro: Full Led com DRL, Luz baixa, alta e com buzinaLuz Traseira: Full LedAssento: Sgo s12Pedal: PlataformaTransmissão: Shimano Tourney Ty500 7V MegarangeVelocidade: 32kmAutonomia estimada: 20-60 Km (depende do peso do ciclista e tipo de terreno, inclinação etc)Altura recomendada: 1,65 - 1,85 mPeso Bike: 32kg",
+      "priceCents": 8791,
+      "promoPriceCents": null,
+      "costCents": 411440,
+      "supplierReferencePriceCents": 685734,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicletas/bicicleta-eletrica-streetgo-20-s12",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho a partir do site público da Condor Bike. Validar autorização de uso de imagens/descrições, custo real de atacado, preço de venda E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": true,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Streetgo",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eletrica_streetgo_20_s12_3397_1_4262dc38f1605c012c29a6ec27c5e851.jpg",
+          "alt": "Bicicleta Eletrica Streetgo 20 S12",
+          "isPrimary": true
+        }
+      ],
+      "specs": {
+        "powerWatts": 750,
+        "battery": "48v, 15AH",
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": null,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": 32,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:40:07.081Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "7a096893-f790-4388-9ea0-e58199a09a6a",
+      "slug": "bicicleta-eletrica-gts-black-fish-500w-para-mobilidade-urbana-preta-bege-2026",
+      "sku": "4059",
+      "name": "Bicicleta Elétrica Gts Black Fish 500w Para Mobilidade Urbana Preta/Bege 2026",
+      "categorySlug": "urbanas",
+      "shortDescription": "BICICLETA ELéTRICA GTS BLACK FISH 500W ARO 14A GTS Black Fish combina o visual de uma scooter elétrica com a praticidade para os deslocamentos do dia a dia. Possui assento amplo, plataforma para apoio dos pés, suspensão,",
+      "description": "BICICLETA ELéTRICA GTS BLACK FISH 500W ARO 14A GTS Black Fish combina o visual de uma scooter elétrica com a praticidade para os deslocamentos do dia a dia. Possui assento amplo, plataforma para apoio dos pés, suspensão, cesto frontal para pequenos objetos e baú traseiro.O motor de 500 W é controlado pelo acelerador no guidão. A bateria recarregável é removível, e o painel permite acompanhar o nível de carga. O modelo conta ainda com farol, luz traseira, indicadores de direção, buzina e retrovisores.CARACTERíSTICAS&bull; Marca: GTS&bull; Modelo: Black Fish&bull; Cor: preta&bull; Potência do motor: 500 W&bull; Tensão nominal: 48 V&bull; Rodas: 14 polegadas&bull; Velocidade máxima de projeto: 32 km/h&bull; Bateria removível: sim&bull; Dimensões informadas no manual: 175 cm de comprimento, 64 cm de largura e 108 cm de alturaMONTAGEM E USOO produto requer montagem e ajustes antes do primeiro uso. Recomendamos que a instalação dos componentes e a conferência dos freios, fixações e sistema elétrico sejam feitas por um profissional qualificado.Leia o manual antes de utilizar. O fabricante indica a scooter para condução individual e orienta evitar jatos de água de alta pressão e trechos alagados.A velocidade alcançada e o consumo da bateria podem variar conforme o percurso, as condições do piso, a carga e a forma de condução.",
+      "priceCents": 8848,
+      "promoPriceCents": null,
+      "costCents": null,
+      "supplierReferencePriceCents": 0,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicleta-eletrica-gts-black-fish-500w-para-mobilidade-urbana-pretabege-2026",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho a partir do site público da Condor Bike. Validar autorização de uso de imagens/descrições, custo real de atacado, preço de venda E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "GTS",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eltrica_gts_black_fish_500w_para_mobilid_1_20261109143019_fb90ee0c86d2.jpg",
+          "alt": "Bicicleta Elétrica Gts Black Fish 500w Para Mobilidade Urbana Preta/Bege 2026",
+          "isPrimary": true
+        }
+      ],
+      "specs": {
+        "powerWatts": 500,
+        "battery": null,
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": 32,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:40:07.174Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": null
+    },
+    {
+      "id": "40fb48c0-0c2a-4b6d-bbc4-4b27193ccddb",
+      "slug": "bicicleta-eletrica-caloi-e-vibe-explorer-suv-10v",
+      "sku": "3939",
+      "name": "Bicicleta Elétrica Caloi E-vibe Explorer Suv 10v",
+      "categorySlug": "passeio-e-trilha",
+      "shortDescription": "ESPECIFICAçõES TéCNICASQuadro e SuspensãoQuadro: Alumínio 6061 tratado, com cabeçote tapered e suporte de freio a disco post mountGarfo: Rock Shox Psylo Silver RC, curso de 130 mm, padrão BoostRodas e PneusAros: Vzan Ove",
+      "description": "ESPECIFICAçõES TéCNICASQuadro e SuspensãoQuadro: Alumínio 6061 tratado, com cabeçote tapered e suporte de freio a disco post mountGarfo: Rock Shox Psylo Silver RC, curso de 130 mm, padrão BoostRodas e PneusAros: Vzan Overland, alumínio, parede duplaCubos: Shimano TC500Raios: Aço inoxidável pretoPneus: Goodyear Peak 29x2.4TransmissãoPedivela: Alumínio, 170/175 mmMovimento central: Integrado ao sistema do motorCorrente: Shimano LG500, 10 velocidadesCassete: Shimano LG300, 10 velocidades, 11-48 dentesCâmbio traseiro: Shimano Cues RD-U6000, 10 velocidadesPassadores: Shimano Cues SL-U6000-10RCockpitGuidão: Alumínio, 35 mm, largura 740 mm (P e M) / 760 mm (G e GG)Suporte de guidão: Alumínio, 35 mm, 50 mmManoplas: Wester MTB ProCaixa de direção: Feimin, integrada, taperedFreiosFreios: Shimano BR-MT410, hidráulicos, post mountManetes: Shimano, alumínioSelim e CanoteSelim: Royal Ciclo Float RVSCanote: Alumínio, 30.9 mm x 300/350/400 mmSistema ElétricoMotor: Caloi C100, central (mid-drive)Voltagem: 36 VPotência: 350 WTorque máximo: 100 NmBateria: 504 Wh (tamanho P) / 630 Wh (tamanhos M, G e GG)Níveis de assistência: 5 níveisVelocidade máxima: 32 km/híndice de proteção: IPX5Autonomia: Até 80 km no nível 1 (conforme condições de teste Caloi)OutrosPedais: Plataforma em plástico",
+      "priceCents": 8904,
+      "promoPriceCents": null,
+      "costCents": 971460,
+      "supplierReferencePriceCents": 1619100,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicletas/bicicleta-eletrica-caloi-e-vibe-explorer-suv-10v-350w-630wh",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho a partir do site público da Condor Bike. Validar autorização de uso de imagens/descrições, custo real de atacado, preço de venda E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": true,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Caloi",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eletrica_caloi_e_vibe_explorer_suv_10v_3939_9205_1_20251219122746_848d64f069de.jpg",
+          "alt": "Bicicleta Elétrica Caloi E-vibe Explorer Suv 10v",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eltrica_caloi_e_vibe_explorer_suv_10v_1_20251219122749_b5004dc3090f.jpg",
+          "alt": "Bicicleta Elétrica Caloi E-vibe Explorer Suv 10v",
+          "isPrimary": false
+        }
+      ],
+      "specs": {
+        "powerWatts": null,
+        "battery": "504 Wh",
+        "declaredRangeKm": 80,
+        "rangeNote": null,
+        "maxSpeedKmh": 32,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:40:07.768Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "ddc1840d-4c12-457d-8877-b975e8b9e16a",
+      "slug": "bicicleta-eletrica-mtb-oggi-8-3-cues-11v-2026",
+      "sku": "3933",
+      "name": "Bicicleta Eletrica Mtb Oggi 8.3 Cues 11v 2026",
+      "categorySlug": "passeio-e-trilha",
+      "shortDescription": "Bicicleta elétrica Oggi 8.3 2026 com Shimano EP6 85Nm, bateria 630Wh e Cues 11v. E-MTB premium na Condor Bike.",
+      "description": "Bicicleta elétrica Oggi 8.3 2026 com Shimano EP6 85Nm, bateria 630Wh e Cues 11v. E-MTB premium na Condor Bike.",
+      "priceCents": 8961,
+      "promoPriceCents": null,
+      "costCents": 1128060,
+      "supplierReferencePriceCents": 1880100,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicletas/bicicleta-eletrica-oggi-8-3-cues-11v-2026-shimano-ep6-630wh",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho a partir do site público da Condor Bike. Validar autorização de uso de imagens/descrições, custo real de atacado, preço de venda E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": true,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Oggi",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eletrica_mtb_oggi_83_cues_11v_2026_1_20251215150706_60a029ce20bd.jpg",
+          "alt": "Bicicleta Eletrica Mtb Oggi 8.3 Cues 11v 2026",
+          "isPrimary": true
+        }
+      ],
+      "specs": {
+        "powerWatts": null,
+        "battery": "630Wh",
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": null,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:40:07.857Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "835b2da6-f89d-4eb9-9b14-ea7176d7f29e",
+      "slug": "bicicleta-eletrica-thunder-c-susp-roda-liga-leve-1000w-preto-laranja",
+      "sku": "4047",
+      "name": "Bicicleta Eletrica Thunder C/susp Roda Liga Leve 1000w Preto Laranja",
+      "categorySlug": "passeio-e-trilha",
+      "shortDescription": "Resumo rápidoA Bicicleta Elétrica Konnan Thunder 1000W é uma opção robusta para mobilidade urbana, lazer e deslocamentos diários. Equipada com motor traseiro de 1000W, bateria de lítio 48V 18,2Ah, pneus Fat 20x4.0 Roda L",
+      "description": "Resumo rápidoA Bicicleta Elétrica Konnan Thunder 1000W é uma opção robusta para mobilidade urbana, lazer e deslocamentos diários. Equipada com motor traseiro de 1000W, bateria de lítio 48V 18,2Ah, pneus Fat 20x4.0 Roda Liga leve, suspensão dianteira e traseira e freios hidráulicos, oferece conforto e força para diferentes tipos de percurso.DestaquesMotor elétrico traseiro de 1000WBateria de lítio 48V 18,2Ah removívelVelocidade máxima limitada a 32 km/hAutonomia informada de 40 a 60 kmPneus Fat 20x4.0Suspensão dianteira e traseiraFreios a disco hidráulicos nas duas rodasTransmissão de 7 velocidadesAcelerador integrado à manoplaDescrição CompletaA Bicicleta Elétrica Konnan Thunder 1000W foi desenvolvida para quem busca uma solução versátil para mobilidade urbana, trabalho e lazer. Seu motor traseiro de 1000W trabalha com sistema de 48V, oferecendo assistência elétrica e acelerador integrado à manopla.A bateria de íon-lítio 48V 18,2Ah é removível, facilitando o processo de recarga. A autonomia informada varia de 40 a 60 km, conforme peso transportado, terreno, nível de assistência e modo de utilização. O tempo de recarga informado é de aproximadamente 9 a 10 horas.O conjunto com pneus Fat 20x4.0, suspensão dianteira e traseira e quadro reforçado oferece maior conforto em pisos irregulares e deslocamentos urbanos. Já os freios a disco hidráulicos de 160 mm nas duas rodas contribuem para uma frenagem mais segura e controlada.A Thunder também conta com transmissão de 7 velocidades, iluminação dianteira e traseira, display LED, cesta dianteira, paralamas e descanso traseiro ajustável, reunindo praticidade e funcionalidade para o uso cotidiano.Na Condor Bike, sua loja de bicicleta, você encontra opções de mobilidade elétrica e bicicletas Konnan para diferentes perfis de uso.Para quem é / Indicado paraMobilidade urbanaTrabalho e deslocamentos diáriosPasseios e lazerQuem busca bicicleta elétrica com pneus FatQuem valoriza suspensão dianteira e traseiraQuem procura motor de maior potência para uso urbanoEspecificações TécnicasMarca: KonnanModelo: ThunderTipo: Bicicleta elétricaMotor: TraseiroPotência: 1000WTensão: 48VControlador: 48V / 1000WVelocidade máxima: Limitada eletronicamente a 32 km/hAcelerador: Integrado à manoplaPedal assistido: SimDisplay: LED 48VBateria: íons de lítioTensão da bateria: 48VCapacidade: 18,2AhBateria removível: SimCarregador: 54,6V / 2ATempo de recarga: 9 a 10 horasAutonomia: 40 a 60 kmQuadro: Aço reforçadoAro: 20, Liga levePneus: Fat 20x4.0Suspensão: Dianteira e traseiraGarfo: Aço com coroa duplaFreios: Disco hidráulico dianteiro e traseiroDiscos: 160 mmTransmissão: 7 velocidadesCatraca: 14-28 dentesPedivela: AçoCoroa: 46 dentesCorrente: ReforçadaAros: AlumínioRaios: 13GVálvula: SchraderCaixa de direção: 1-1/8Sistema de direção: ThreadlessIluminação: Dianteira e traseiraCesta dianteira: SimParalamas: SimDescanso traseiro ajustável: SimConteúdo da Caixa1 Bicicleta Elétrica Konnan Thunder 1000W1 Bateria de lítio 48V 18,2Ah1 Carregador 54,6V / 2A1 Cesta dianteiraParalamasPerguntas Frequentes (FAQ)Qual é a potência da Konnan Thunder?O modelo utiliza motor traseiro de 1000W.Qual é a bateria da bicicleta?A Konnan Thunder utiliza bateria de lítio 48V 18,2Ah removível.Qual é a autonomia?A autonomia informada é de 40 a 60 km, podendo variar conforme peso, terreno, velocidade e modo de uso.Ela possui acelerador?Sim. Possui acelerador integrado à manopla.Os freios são hidráulicos?Sim. O modelo utiliza freios a disco hidráulicos nas duas rodas.A bicicleta possui suspensão?Sim. Conta com suspensão dianteira e traseira.Qual é a capacidade máxima de carga?A ficha enviada informa 150 kg, mas há divergência em outras fontes. Recomendo manter (confirmar) até validação final do fornecedor.",
+      "priceCents": 9017,
+      "promoPriceCents": null,
+      "costCents": 338047,
+      "supplierReferencePriceCents": 563411,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicleta-eletrica-konnan-thunder-1000w-48v-182ah-fat-aro-20",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho a partir do site público da Condor Bike. Validar autorização de uso de imagens/descrições, custo real de atacado, preço de venda E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": true,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Konnan",
+      "variants": [
+        {
+          "label": "Preto/Laranja",
+          "color": "Preto/Laranja"
+        },
+        {
+          "label": "Preto/Branco",
+          "color": "Preto/Branco"
+        },
+        {
+          "label": "Branco",
+          "color": "Branco"
+        },
+        {
+          "label": "Cinza",
+          "color": "Cinza"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eltrica_konnan_thunder_1000w_48v_a20_pre_1_20261116082750_d7a2b2be4da4.jpg",
+          "alt": "Bicicleta Eletrica Thunder C/susp Roda Liga Leve 1000w Preto Laranja",
+          "isPrimary": true
+        }
+      ],
+      "specs": {
+        "powerWatts": 1000,
+        "battery": "48V 18,2Ah",
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": 32,
+        "speedNote": null,
+        "chargingTimeHours": "9 a 10 horas",
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:40:07.953Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "9295a18c-f580-418c-88ee-8fb4bb90e3c4",
+      "slug": "bicicleta-eletrica-groove-e-ska-8-velocidades",
+      "sku": "2865",
+      "name": "Bicicleta Elétrica Groove E-ska 8 Velocidades",
+      "categorySlug": "urbanas",
+      "shortDescription": ".",
+      "description": ".",
+      "priceCents": 9073,
+      "promoPriceCents": null,
+      "costCents": 658799,
+      "supplierReferencePriceCents": 1097999,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicleta-eletrica-groove-e-ska-8-velocidades",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Groove",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eletrica_groove_e_ska_8_velocidades_2865_variacao_3275_1_7f5b63498c1dd2633974a9d4dfbbdcdc.jpg",
+          "alt": "Bicicleta Elétrica Groove E-ska 8 Velocidades",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eletrica_groove_e_ska_8_velocidades_2865_1_7f5b63498c1dd2633974a9d4dfbbdcdc.jpg",
+          "alt": "Bicicleta Elétrica Groove E-ska 8 Velocidades",
+          "isPrimary": false
+        }
+      ],
+      "specs": {
+        "powerWatts": null,
+        "battery": null,
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": null,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:56.573Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "1b0e34bc-87cf-4815-90bd-486b03c26d50",
+      "slug": "bicicleta-eletrica-mtb-oggi-8-0-com-acelerador-acera-2024",
+      "sku": "3151",
+      "name": "Bicicleta Eletrica Mtb Oggi 8.0 com Acelerador Acera 2024",
+      "categorySlug": "passeio-e-trilha",
+      "shortDescription": "Bicicleta elétrica Oggi 29 8.0 2024 com motor 250W, bateria 460Wh e Shimano Acera 8v. E-bike com acelerador na Condor Bike.",
+      "description": "Bicicleta elétrica Oggi 29 8.0 2024 com motor 250W, bateria 460Wh e Shimano Acera 8v. E-bike com acelerador na Condor Bike.",
+      "priceCents": 9130,
+      "promoPriceCents": null,
+      "costCents": 458946,
+      "supplierReferencePriceCents": 764910,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicletas/bicicleta-eletrica-oggi-29-8-0-acelerador-2024",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Oggi",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eletrica_oggi_29_8_0_com_acelerador_2024_3151_1_7e71db69318bc5c6040d14ca348955a5.jpg",
+          "alt": "Bicicleta Eletrica Mtb Oggi 8.0 com Acelerador Acera 2024",
+          "isPrimary": true
+        }
+      ],
+      "specs": {
+        "powerWatts": 250,
+        "battery": "460Wh",
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": null,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:56.703Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "87cbb74b-6ede-4c27-9496-418b88366ac9",
+      "slug": "bicicleta-eletrica-mtb-oggi-8-2-cues-10v-2025",
+      "sku": "3289",
+      "name": "Bicicleta Eletrica Mtb Oggi 8.2 Cues 10v 2025",
+      "categorySlug": "passeio-e-trilha",
+      "shortDescription": "Bicicleta Elétrica MTB Oggi 29 8.2 Cues 10v 2025 110NmResumo rápidoA Bicicleta Elétrica MTB Oggi 29 8.2 2025 é uma e-bike aro 29 com motor Oggi T110 de 250W e 110Nm de torque, bateria 504Wh, transmissão Shimano Cues 10v ",
+      "description": "Bicicleta Elétrica MTB Oggi 29 8.2 Cues 10v 2025 110NmResumo rápidoA Bicicleta Elétrica MTB Oggi 29 8.2 2025 é uma e-bike aro 29 com motor Oggi T110 de 250W e 110Nm de torque, bateria 504Wh, transmissão Shimano Cues 10v LinkGlide e suspensão Suntour XCR Air 120mm. Principais DiferenciaisMotor Oggi T110 250W com 110Nm de torqueBateria 504Wh (LG ou Samsung)Transmissão Shimano Cues U6000 10v LinkGlideSuspensão Suntour XCR Air 120mm com trava remotaFreios Shimano Deore M4100 180mmCubos Boost Shimano TC500Pneus Kenda Booster SCT 29x2.40 KevlarGancheira UDHAro 29 Descrição CompletaA Bicicleta Elétrica MTB Oggi 29 8.2 Cues 10v 2025 é uma e-bike de alto desempenho para quem busca potência real nas trilhas e desempenho superior no uso urbano.Seu motor Oggi T110 de 250W com impressionantes 110Nm de torque oferece força suficiente para encarar subidas íngremes e terrenos técnicos com facilidade.A bateria 36V 504Wh (LG ou Samsung) integrada ao quadro garante excelente autonomia e melhor distribuição de peso.Equipada com transmissão Shimano Cues U6000 10 velocidades com tecnologia LinkGlide, a bike oferece trocas suaves e maior durabilidade &mdash; essencial em bicicletas elétricas de alto torque.A suspensão Suntour XCR Air 120mm com trava remota eleva o nível de absorção e controle, enquanto os freios Shimano Deore M4100 com rotores 180mm garantem potência de frenagem superior.Os cubos Shimano TC500 Boost 110x15 / 148x12 aumentam rigidez e estabilidade, e os pneus Kenda Booster SCT Kevlar 29x2.40 oferecem excelente tração.Entre as bicicletas elétricas aro 29, a Oggi 8.2 2025 é uma das mais potentes da categoria com excelente custo-benefício.Na Condor Bike, sua loja de bicicleta em São José dos Campos, você encontra bicicletas elétricas com suporte especializado. Indicado ParaTrilhas moderadasSubidas técnicasUso urbano com desempenhoCiclistas que querem e-bike potenteQuem busca elétrica com 110Nm⚙️ Especificações TécnicasQuadro: Alumínio 29 BW 8.2 | Bateria integrada removível | Cabeamento interno | Gancheira UDHTamanhos: S / M / LSuspensão: Suntour XCR Air 120mm com trava remotaMotor: Oggi T110 | 250W | 110NmBateria: 36V | 504Wh | 14Ah | LG ou SamsungDisplay: Oggi TFT 1.14\" com 5 níveis de assistênciaTransmissão: Shimano Cues U6000 10vCassete: Shimano LG300 11-48TCorrente: Shimano LinkGlide LG500Freios: Shimano Deore M4100 hidráulico 180mmCubos: Shimano TC500 Boost 110x15 / 148x12Aros: Alex Rims parede dupla anodizadoPneus: Kenda Booster SCT Kevlar 29x2.40Peso: Aproximadamente 20,7 kgGarantia: 2 anos quadro | 1 ano bateria",
+      "priceCents": 9186,
+      "promoPriceCents": null,
+      "costCents": 998460,
+      "supplierReferencePriceCents": 1664100,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicletas/bicicleta-eletrica-oggi-29-8-2-cues-10v-2025-110nm",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Oggi",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eletrica_mtb_oggi_82_cues_10v_2025_3289_9349_1_20260529165200_565e041df96e.jpg",
+          "alt": "Bicicleta Eletrica Mtb Oggi 8.2 Cues 10v 2025",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eletrica_mtb_oggi_82_cues_10v_2025_1_20251110095439_fcd063198960.jpg",
+          "alt": "Bicicleta Eletrica Mtb Oggi 8.2 Cues 10v 2025",
+          "isPrimary": false
+        }
+      ],
+      "specs": {
+        "powerWatts": 250,
+        "battery": "504Wh",
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": null,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": 20.7,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:56.839Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "66f4a505-83f7-4efe-b63d-a75165aca035",
+      "slug": "bicicleta-eletrica-mtb-oggi-8-6-cues-xt-2024",
+      "sku": "3463",
+      "name": "Bicicleta Eletrica Mtb Oggi 8.6 Cues/xt 2024",
+      "categorySlug": "passeio-e-trilha",
+      "shortDescription": "Ficha Técnica Completa QUADROQuadro 29 em alumínio com bateria integrada e removível ao tubo inferior com rota interna dos cabos e gancheira UDH SUSPENSÃORock Shox Recon Gold Air com curso 120mm c/ trava Shock- ALAVANCA ",
+      "description": "Ficha Técnica Completa QUADROQuadro 29 em alumínio com bateria integrada e removível ao tubo inferior com rota interna dos cabos e gancheira UDH SUSPENSÃORock Shox Recon Gold Air com curso 120mm c/ trava Shock- ALAVANCA DE CÂMBIOShimano SW-EN600 NÚMERO DE MARCHAS11 velocidades eletrônico DI2 CÂMBIO DIÂNTEIRO- CÂMBIO TRASEIROShimano XT 11V M8150 DI2 CASSETEShimano Cues 11V 11-50D LG400 MOTOR CENTRALShimano EP6 / 250W / 85Nm BATERIAShimano EN805 / 36V / 504Wh / 14Ah CICLOCOMPUTADORShimano EN600 PEDIVELAShimano EM600 170mm CORRENTEShimano LINKGLIDE 11v LG500 GUIDÃOAlumínio 31,8mm SUPORTE DO GUIDÃOAlumínio 31,8mm CAIXA DE DIREÇÃOFSA ICR integrado MANOPLARockShox CONJUNTO DE FREIOHidráulico Shimano Deore M4100 4 pistões com rotor dianteiro e traseiro 180mm PEDALMTB-Plataforma SELIMSELLE ITALIA X Superflow Confort CANOTE DO SELIMCanote retrátil X-FUSION 30.9mm CUBO DIANTEIROShimano XT M8010 32 furos 110x15 CUBO TRASEIROShimano XT M8010 32 furos 148x12 AROSAlexrims parede dupla anodizado RAIOSAço inoxidável PNEU",
+      "priceCents": 9243,
+      "promoPriceCents": null,
+      "costCents": 1317060,
+      "supplierReferencePriceCents": 2195100,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicletas/bicicleta-eletrica-oggi-29-8-6-cuesxt",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Oggi",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eletrica_oggi_29_8_6_cues_xt_3463_variacao_8613_1_dcb383f383f387591cb0f88d976930eb.jpg",
+          "alt": "Bicicleta Eletrica Mtb Oggi 8.6 Cues/xt 2024",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eletrica_oggi_29_8_6_cues_xt_3463_1_dcb383f383f387591cb0f88d976930eb.jpg",
+          "alt": "Bicicleta Eletrica Mtb Oggi 8.6 Cues/xt 2024",
+          "isPrimary": false
+        }
+      ],
+      "specs": {
+        "powerWatts": 250,
+        "battery": "504Wh",
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": null,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:56.979Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "90009d92-cd98-45aa-b34c-78a0cc00962e",
+      "slug": "bicicleta-caloi-mtb-eletrica-e-vibe-explorer-cinza-2025",
+      "sku": "3603",
+      "name": "Bicicleta Caloi Mtb Eletrica E-vibe Explorer Cinza 2025",
+      "categorySlug": "passeio-e-trilha",
+      "shortDescription": "Resumo rápidoA Bicicleta Caloi MTB Elétrica E-Explorer 2025 é uma bicicleta moutain bike aro 29 com motor central 250W e torque de 75Nm. Ideal para trilhas, subidas exigentes e mobilidade com assistência elétrica potente",
+      "description": "Resumo rápidoA Bicicleta Caloi MTB Elétrica E-Explorer 2025 é uma bicicleta moutain bike aro 29 com motor central 250W e torque de 75Nm. Ideal para trilhas, subidas exigentes e mobilidade com assistência elétrica potente e autonomia de 504Wh.DestaquesMotor central Caloi C75 250W com 75Nm de torqueBateria 504Wh (36V 14Ah)Até 5 níveis de assistência elétricaVelocidade assistida até 32 km/hQuadro em alumínio 6061 tratadoSuspensão 120mm para trilhasFreios hidráulicosPneus Goodyear Peak 29x2.25Descrição CompletaA Bicicleta Caloi MTB Elétrica E-Explorer 2025 foi desenvolvida para quem quer expandir seus limites nas trilhas e também ter mais desempenho no uso urbano. Seu conjunto combina robustez estrutural, assistência elétrica eficiente e componentes confiáveis para encarar subidas longas e terrenos variados.Equipada com motor central Caloi C75 36V 250W, entrega até 75Nm de torque, oferecendo arrancadas fortes e excelente desempenho em aclives. A bateria integrada de 504Wh (36V 14Ah) proporciona ótima autonomia para pedais prolongados, com 5 níveis de assistência ajustáveis conforme sua necessidade.O quadro em alumínio 6061 tratado com cabeçote tapered garante resistência e estabilidade. A suspensão dianteira de 120mm melhora o controle em terrenos irregulares, enquanto os freios hidráulicos oferecem segurança nas descidas.Com pneus Goodyear Peak 29x2.25 e rodas Vzan P100, essa bicicleta elétrica aro 29 entrega tração e conforto. Entre as bicicletas Caloi elétricas, a E-Explorer 2025 se destaca pelo equilíbrio entre potência, autonomia e versatilidade.Na Condor Bike, sua loja de bicicleta e loja mountain bike em São José dos Campos, você encontra bicicletas Caloi elétricas com melhor preco bicicleta e atendimento especializado.Para quem é / Indicado paraTrilhas leves e moderadasSubidas longas com assistência elétricaCiclistas que querem mais autonomia no pedalUso urbano com suporte elétricoQuem busca bicicleta elétrica MTB aro 29Especificações TécnicasQuadro: Alumínio 6061 tratado | Post Mount | TaperedGarfo: Golden Wheel 120mm Quick ReleaseMotor: Caloi C75 Mid System 36V 250WTorque Máximo: 75NmBateria: 504Wh (36V 14Ah)Velocidade Máxima Assistida: 32 km/hNíveis de Assistência: 5 níveisíndice de Proteção: IPX5Transmissão: 8 velocidadesCâmbio Traseiro: Shimano Acera RD-M3020Passadores: Shimano Altus SL-M315-8RCassete: Shimano HG400 11-40DCorrente: KMC E8SFreios: Logan M500 hidráulicoCubos: Novatec D761DSE / D442SAros: Vzan P100 parede duplaPneus: Goodyear Peak 29x2.25Canote: Alumínio 30.9 com quick releaseConteúdo da CaixaBicicleta Caloi MTB Elétrica E-Explorer 2025Bateria integradaCarregador originalManual do fabricanteNota fiscal",
+      "priceCents": 9299,
+      "promoPriceCents": null,
+      "costCents": 512943,
+      "supplierReferencePriceCents": 854905,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicletas/bicicleta-caloi-mtb-eletrica-e-explorer-2025-250w-504wh",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Caloi",
+      "variants": [
+        {
+          "label": "Preto",
+          "color": "Preto"
+        },
+        {
+          "label": "Verde",
+          "color": "Verde"
+        },
+        {
+          "label": "Vermelho",
+          "color": "Vermelho"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_caloi_mtb_eletrica_e_explorer_cinza_2025_3603_1_2903c2e0080c5ae899d789c5f999cabf.jpg",
+          "alt": "Bicicleta Caloi Mtb Eletrica E-vibe Explorer Cinza 2025",
+          "isPrimary": true
+        }
+      ],
+      "specs": {
+        "powerWatts": 250,
+        "battery": "504Wh",
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": 32,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:57.722Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "a4fec2f9-c23a-4d4d-a8b3-21b4cc4fd6f3",
+      "slug": "bicicleta-oggi-e-bike-potenza-sport-deore-2025",
+      "sku": "3595",
+      "name": "Bicicleta Oggi E-Bike Potenza Sport Deore 2025",
+      "categorySlug": "passeio-e-trilha",
+      "shortDescription": "Ficha Técnica Completa QUADROQuadro em fibra de carbono full suspension com 160mm de curso com bateria integrada e removível ao tubo inferior com rota interna dos cabos e gancheira UDH* SUSPENSÃOROCKSHOX DOMAIN RC com cu",
+      "description": "Ficha Técnica Completa QUADROQuadro em fibra de carbono full suspension com 160mm de curso com bateria integrada e removível ao tubo inferior com rota interna dos cabos e gancheira UDH* SUSPENSÃOROCKSHOX DOMAIN RC com curso de 160mm ShockROCKSHOX SUPER DELUXE SELECT+ ALAVANCA DE CÂMBIOShimano Deore M6100 NÚMERO DE MARCHAS12v CÂMBIO DIÂNTEIRO- CÂMBIO TRASEIROShimano Deore M6100 CASSETEShimano Deore 12v 10-51D M6100 MOTOR / POTENCIA / TORQUEShimano EP6 / 250W / 85Nm BATERIA / TENSÃO / ENERGIAShimano EN806 / 36V / 630Wh / 17,5Ah CICLOCOMPUTADORShimano EM800 PEDIVELAShimano EM600 165mm CORRENTEShimano Deore 12V M6100 GUIDÃORACE FACE CHESTER 35mm SUPORTE DO GUIDÃORACE FACE CHESTER 35mm CAIXA DE DIREÇÃOACROSS ICR Integrado MANOPLARACE FACE HALF Nelson CONJUNTO DE FREIOHidráulico Shimano Deore M4100 4 pistões com rotor dianteiro e traseiro de 203mm PEDALPLATAFORMA SELIMSELLE ITALIA X SUPERFLOW CONFORT CANOTE DO SELIMCanote Retrátil X-Fusion 31.6mm CUBO DIANTEIRORoda dianteira: Alexrims VED3B 110x15 CUBO TRASEIRORoda traseira: Alexrims VED3B 148x12 AROSRoda dianteira: Alexrims VED3B 110x15 / Roda traseira: Alexrims VED3B 148x12 RAIOSRoda dianteira: Alexrims VED3B 110x15 / Roda traseira: Alexrims VED3B 148x12 PNEUPNEU MAXXIS 29 KEVLAR ASSEGAI - 2,50 (D) MINION DHR II - 2,40 (T) ou PNEU KENDA 29 X 2,60 KEVLAR HELLKAT(D)/NEVEGAL 2(T)",
+      "priceCents": 9356,
+      "promoPriceCents": null,
+      "costCents": 2159946,
+      "supplierReferencePriceCents": 3599910,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicletas/bicicleta-oggi-e-bike-potenza-sport-deore-2025",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Oggi",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_oggi_e_bike_potenza_sport_deore_2025_3595_1_9128ba9c9d964b48dd9999e11d0637da.jpg",
+          "alt": "Bicicleta Oggi E-Bike Potenza Sport Deore 2025",
+          "isPrimary": true
+        }
+      ],
+      "specs": {
+        "powerWatts": 250,
+        "battery": "630Wh",
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": null,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:57.850Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "6d0c4fd3-ca30-490e-9686-0be458c3a758",
+      "slug": "bicicleta-eletrica-aro-29-e-bike-caloi-rush-2025",
+      "sku": "3921",
+      "name": "Bicicleta Eletrica Aro 29 E-bike Caloi Rush 2025",
+      "categorySlug": "passeio-e-trilha",
+      "shortDescription": "EspecificaçõesQuadro Alumínio Hidroformado, liga 6061, Tapered, Gancheira Removível, Ponteiras Forjadas para Freio a Disco, Cabeamento Interno com iluminação integrada no cabeçote, clearence para pneu de até 42mm e supor",
+      "description": "EspecificaçõesQuadro Alumínio Hidroformado, liga 6061, Tapered, Gancheira Removível, Ponteiras Forjadas para Freio a Disco, Cabeamento Interno com iluminação integrada no cabeçote, clearence para pneu de até 42mm e suporte para bagageiro e para-lama dianteiro e traseiro.Garfo Caloi HeadShock 25mm de cursoAros Aro 700 em alumínio - Parede dupla - 36 FurosCubos Alumínio 36F QRRaios InoxPneu Goodyear Transit Tour - 700x40 - com faixa refletivaPedal Freestyle MC-04 9/16Pedivela Prowheel - 40T 170mmMovimento Central Feimin B908 2NLCorrente KMC Z8.3Cassete Shunfeng - 7 velocidades - 14-34DCâmbio traseiro Shimano RD-TY300 7VPassadores Shimano TX30 7VGuidão Alumínio - P 31.8X720mm / M - G 31.8X740mm / XG 31.8X760mmSuporte de guidão Alumínio, 7&deg;, P - 70mm / M - G 80mm / XG - 90mmManoplas Ergonomica - 135mmMovimento de direção Feimin - FP-H889T - Integrado - TaperedFreios Hidráulico - Logan M500 - Rotores 160/180mmManete de freios AlumínioSelim Selle Royal - ModerateCanote do selim Alumínio 30.9x300mm - Com LEDMotor Caloi C40 &ndash; 250W, 40N.m, com acelerador e sensor de cadênciaVoltagem 36Víndice de Proteção IPX5Velocidade máxima 32 km/hNíveis de Assitência 5 NíveisBateria C176.4, 36V &ndash; 4.9Ah, com entrada USB-A. Compatível com bateria adicionalAutonomia Até 25km com 1 bateriaPotência 250W | 40N.mPESO SUPORTADO: 100 KG *Para usuários acima de 100 kg recomenda-se reforçar alguns componentes da bicicleta como aros e procurar um Serviço Autorizado Caloi para melhor orientação. Isso evitará danos indesejáveis.GARANTIA: Garantia geral de 90 dias. Para mais informações sobre a garantia clique aqui.OBSERVAçãO: As especificações estão sujeitas a alterações sem aviso prévio, podendo variar com base na disponibilidade de componentes e outros fatores.",
+      "priceCents": 9412,
+      "promoPriceCents": null,
+      "costCents": 296460,
+      "supplierReferencePriceCents": 494100,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicleta-eletrica-aro-29-e-bike-caloi-rush-2025",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Caloi",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eletrica_aro_29_e_bike_caloi_rush_2025_3921_9175_1_20251113175018_a068a2d86fde.jpg",
+          "alt": "Bicicleta Eletrica Aro 29 E-bike Caloi Rush 2025",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eletrica_aro_29_e_bike_caloi_rush_2025_1_20251113175022_f725581f129c.jpg",
+          "alt": "Bicicleta Eletrica Aro 29 E-bike Caloi Rush 2025",
+          "isPrimary": false
+        }
+      ],
+      "specs": {
+        "powerWatts": 250,
+        "battery": null,
+        "declaredRangeKm": 25,
+        "rangeNote": null,
+        "maxSpeedKmh": 32,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:57.971Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "16fe9970-a234-4147-a3f4-b99e64e92213",
+      "slug": "bicicleta-eletrica-oggi-razzo-t-130-cues-32-km-h",
+      "sku": "3945",
+      "name": "Bicicleta Elétrica Oggi Razzo T-130 Cues 32 Km/h",
+      "categorySlug": "passeio-e-trilha",
+      "shortDescription": "Bicicleta elétrica Oggi Razzo T130 com 130Nm, 840Wh e suspensão 160mm. E-MTB full suspension premium na Condor Bike.",
+      "description": "Bicicleta elétrica Oggi Razzo T130 com 130Nm, 840Wh e suspensão 160mm. E-MTB full suspension premium na Condor Bike.",
+      "priceCents": 9468,
+      "promoPriceCents": null,
+      "costCents": 1619946,
+      "supplierReferencePriceCents": 2699910,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicletas/bicicleta-eletrica-oggi-razzo-t130-840wh-130nm-2026",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Oggi",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eletrica_oggi_razzo_t_130_cues_32_kmh_amarela_e_preta_3945_9215_1_20260127180917_f86c309d88eb.png",
+          "alt": "Bicicleta Elétrica Oggi Razzo T-130 Cues 32 Km/h",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eltrica_oggi_razzo_t_130_cues_32_kmh_ama_1_20260123142457_e40571854694.png",
+          "alt": "Bicicleta Elétrica Oggi Razzo T-130 Cues 32 Km/h",
+          "isPrimary": false
+        }
+      ],
+      "specs": {
+        "powerWatts": null,
+        "battery": "840Wh",
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": null,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:58.100Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "112153ec-59d6-419d-bb06-9c62e5ce1547",
+      "slug": "bicicleta-eletrica-caloi-e-vibe-lift-2026-full-suspension-500w",
+      "sku": "4027",
+      "name": "Bicicleta Elétrica Caloi E-vibe Lift 2026 Full Suspension 500w",
+      "categorySlug": "passeio-e-trilha",
+      "shortDescription": "Resumo rápidoA Bicicleta Elétrica Caloi E-Vibe Lift 2026 é uma e-MTB full suspension de alta performance, equipada com motor Caloi C130 de 500W e 130Nm, bateria principal de 705Wh, suspensão RockShox e transmissão Shiman",
+      "description": "Resumo rápidoA Bicicleta Elétrica Caloi E-Vibe Lift 2026 é uma e-MTB full suspension de alta performance, equipada com motor Caloi C130 de 500W e 130Nm, bateria principal de 705Wh, suspensão RockShox e transmissão Shimano CUES 11v. Desenvolvida para trilhas e ciclistas que procuram potência, controle e tecnologia.DestaquesMotor Caloi C130 &ndash; 500W e 130NmBateria principal de 705WhBateria extra de 235Wh, totalizando até 940Wh na configuração informadaQuadro alumínio 6061 com 150mm de curso traseiroSuspensão RockShox Psylo com 160mm de cursoShock RockShox Deluxe Select PlusTransmissão Shimano CUES 11 velocidadesFreios hidráulicos Shimano M4100 com rotores de 203mmCanote retrátil Race Face AeffectQuadro Boost, Tapered e UDHDescrição CompletaA Caloi E-Vibe Lift 2026 é uma bicicleta elétrica full suspension desenvolvida para quem procura alto desempenho em trilhas, subidas e terrenos técnicos. Seu conjunto combina motor de alto torque, suspensões de longo curso e uma geometria preparada para uma pilotagem mais agressiva.O quadro em alumínio 6061 hidroformado utiliza sistema de suspensão Horst Link, 150mm de curso traseiro, gancheira UDH, eixo Boost 12x148mm, cabeçote tapered e cabeamento interno. Na dianteira, a RockShox Psylo de 160mm trabalha em conjunto com o shock RockShox Deluxe Select Plus, proporcionando controle e absorção em terrenos irregulares.O sistema elétrico utiliza o motor Caloi C130 de 48V, 500W e 130Nm de torque, com cinco níveis de assistência. A bateria principal possui 705Wh (14,9Ah), enquanto a configuração informada prevê bateria extra de 235Wh, alcançando 940Wh de capacidade total. A autonomia informada pela Caloi é de até 100 km, variando conforme condições de uso, terreno, assistência, peso do ciclista e demais fatores.A transmissão Shimano CUES U6000 de 11 velocidades, com cassete 11-50D e corrente KMC E-Glide-s, complementa a proposta de uso intenso. Para controle nas descidas, a E-Vibe Lift utiliza freios hidráulicos Shimano M4100 com rotores de 203mm, pneus Goodyear Newton e canote retrátil Race Face Aeffect.Na Condor Bike, sua loja de bicicleta, você encontra bicicletas Caloi e opções de e-MTB para quem procura tecnologia e desempenho nas trilhas.Para quem é / Indicado paraTrilhas técnicasMountain bike elétricoSubidas longas e terrenos de maior inclinaçãoCiclistas que procuram uma e-MTB full suspensionPedais de maior distânciaUso esportivo e recreativo em MTBEspecificaçõesQuadro: Alumínio 6061 hidroformadoSistema traseiro: Horst LinkCurso traseiro: 150mmGancheira: UDHEixo traseiro: Boost 12x148mmCabeçote: TaperedCabeamento: InternoGarfo: RockShox Psylo &ndash; 160mmShock: RockShox Deluxe Select Plus &ndash; 210x55mmMotor: Caloi C130Voltagem: 48VPotência: 500WTorque máximo: 130NmVelocidade máxima informada: 45km/hNíveis de assistência: 5Bateria principal: 705Wh / 14,9AhBateria extra: 235Wh / 4,9AhCapacidade total informada: 940WhAutonomia informada: Até 100km, conforme condições de teste CaloiCâmbio traseiro: Shimano CUES RD-U6000 11vPassador: Shimano CUES SL-U6000-11RCassete: Shimano LG400 11-50D &ndash; 11vCorrente: KMC E-Glide-sPedivela: Alumínio &ndash; 170/175mmFreios: Shimano M4100 hidráulicosRotores: 203mmAros: Vzan Overland &ndash; parede dupla &ndash; 32FCubos: Shimano TC500 Boost Thru Axle &ndash; 32FRaios: Inox jateadoPneu dianteiro: Goodyear Newton 29x2.5Pneu traseiro: Goodyear Newton 29x2.4Guidão: Race Face Turbine &ndash; alumínio &ndash; 800x20x35mmMesa: Race Face Turbine &ndash; alumínio &ndash; 50x35mmManoplas: Wester MTB Pro &ndash; 125mmSelim: Royal Ciclo SRX com alívioCanote: Race Face Aeffect retrátil &ndash; 31,6mm &ndash; 125/150/170mmPedal: Freestyle MC-04 9/16",
+      "priceCents": 9525,
+      "promoPriceCents": null,
+      "costCents": 1538999,
+      "supplierReferencePriceCents": 2564999,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicleta-eletrica-caloi-e-vibe-lift-2026-full-suspension-500w",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Caloi",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eletrica_caloi_e_vibe_lift_2026_full_suspension_500w_4027_9441_1_20260827145618_1e638e5e7d6e.png",
+          "alt": "Bicicleta Elétrica Caloi E-vibe Lift 2026 Full Suspension 500w",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eltrica_caloi_e_vibe_lift_2026_full_susp_1_20260827145628_af9334863d93.png",
+          "alt": "Bicicleta Elétrica Caloi E-vibe Lift 2026 Full Suspension 500w",
+          "isPrimary": false
+        }
+      ],
+      "specs": {
+        "powerWatts": 500,
+        "battery": "705Wh",
+        "declaredRangeKm": 100,
+        "rangeNote": null,
+        "maxSpeedKmh": 45,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:58.225Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "7b4ea662-b55b-431d-baeb-2d4f607ed657",
+      "slug": "bicicleta-eletrica-oggi-big-wheel-8-4-2027-aro-29-sram-eagle-70-t-type-12v",
+      "sku": "4069",
+      "name": "Bicicleta Elétrica Oggi Big Wheel 8.4 2027 Aro 29 Sram Eagle 70 T-type 12v",
+      "categorySlug": "passeio-e-trilha",
+      "shortDescription": "Conheça a Oggi Big Wheel 8.4 2027: motor central de 130 Nm, bateria removível de 840 Wh, SRAM Eagle 70 12v e suspensão RockShox. Confira na Condor Bike.",
+      "description": "Conheça a Oggi Big Wheel 8.4 2027: motor central de 130 Nm, bateria removível de 840 Wh, SRAM Eagle 70 12v e suspensão RockShox. Confira na Condor Bike.",
+      "priceCents": 9581,
+      "promoPriceCents": null,
+      "costCents": 1182600,
+      "supplierReferencePriceCents": 1971000,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicleta-eletrica-oggi-big-wheel-8-4-2027-eagle-70-12v",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Oggi",
+      "variants": [
+        {
+          "label": "Aro 29 SRAM Eagle 70 T-Type 12v"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/bicicleta_eltrica_oggi_big_wheel_84_2027_aro_29_sr_1_20261210090655_6cd785f0bb0f.png",
+          "alt": "Bicicleta Elétrica Oggi Big Wheel 8.4 2027 Aro 29 Sram Eagle 70 T-type 12v",
+          "isPrimary": true
+        }
+      ],
+      "specs": {
+        "powerWatts": null,
+        "battery": "840 Wh",
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": null,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:58.353Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "4832a9ee-f05a-4f96-8797-fdf0060b7f6e",
+      "slug": "scooter-venture-600w-48v-20ah",
+      "sku": "3901",
+      "name": "Scooter Venture 600w 48v/20Ah",
+      "categorySlug": "scooters-eletricas",
+      "shortDescription": "Scooter elétrica Venture 600w 48v/20AhMotor: 600w com velocidade máxima limitada a 32km/hLargura: 66cmDistância entre eixos: 106cmEquipamento dotado de: dispositivo limitador eletrônico de velocidade (limitado a 32km/h);",
+      "description": "Scooter elétrica Venture 600w 48v/20AhMotor: 600w com velocidade máxima limitada a 32km/hLargura: 66cmDistância entre eixos: 106cmEquipamento dotado de: dispositivo limitador eletrônico de velocidade (limitado a 32km/h); campainha; sinalização noturna dianteira, traseira e lateralBateria de chumbo 48V 20AhPneus aro 14Display digitalFreios de tamborCom controle remotoCapacidade máxima 120KgPeso líquido: 61kgMedidas embalagem: 158*35*75cm, 67kgs>> Equipamento de mobilidade individual autopropelido, dispensado de habilitação, registro e emplacamento conforme resolução Contran 996/2023",
+      "priceCents": 9638,
+      "promoPriceCents": null,
+      "costCents": 242999,
+      "supplierReferencePriceCents": 404999,
+      "supplierSourceUrl": "https://www.condorbike.com.br/scooter-venture-600w-48v20ah",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Venture",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/scooter_venture_600w_48v20ah_2_20250829175526_5268862a44f3.jpg",
+          "alt": "Scooter Venture 600w 48v/20Ah",
+          "isPrimary": true
+        }
+      ],
+      "specs": {
+        "powerWatts": 600,
+        "battery": "48v/20Ah",
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": 32,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": 61,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:59.371Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "40639192-53b0-45d2-8689-6032794c6fed",
+      "slug": "scooter-urban-500w-48v-12ah",
+      "sku": "3911",
+      "name": "Scooter urban 500w 48v/12ah",
+      "categorySlug": "scooters-eletricas",
+      "shortDescription": "Descrição do ProdutoScooter elétrica urban 500w 48v/12AhMotor: 500w com velocidade máxima limitada a 32km/h Autonomia de até 40kmLargura: 65cmDistância entre eixos: 100cmEquipamento dotado de: dispositivo limitador eletr",
+      "description": "Descrição do ProdutoScooter elétrica urban 500w 48v/12AhMotor: 500w com velocidade máxima limitada a 32km/h Autonomia de até 40kmLargura: 65cmDistância entre eixos: 100cmEquipamento dotado de: dispositivo limitador eletrônico de velocidade (limitado a 32km/h); campainha; sinalização noturna dianteira, traseira e lateralBateria de chumbo 48V 12AhPneus aro 14Display digitalFreios de tamborCapacidade máxima 120KgPeso líquido: 44kgMedidas embalagem: 122*29*64cm, 48kgs>> Equipamento de mobilidade individual autopropelido, dispensado de habilitação, registro e emplacamento conforme resolução Contran 996/2023",
+      "priceCents": 9694,
+      "promoPriceCents": null,
+      "costCents": 188995,
+      "supplierReferencePriceCents": 314991,
+      "supplierSourceUrl": "https://www.condorbike.com.br/scooter-eletrica-2025/scotter-urban-500w-48v12ah",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Marca pendente",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/scotter_urban_500w_48v12ah_1_20251001083314_3e820da266d3.jpg",
+          "alt": "Scooter urban 500w 48v/12ah",
+          "isPrimary": true
+        }
+      ],
+      "specs": {
+        "powerWatts": 500,
+        "battery": "48v/12ah",
+        "declaredRangeKm": 40,
+        "rangeNote": null,
+        "maxSpeedKmh": 32,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": 44,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:59.509Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "90be47eb-0af3-41b2-8d80-5b647ad05351",
+      "slug": "scooter-eletrica-evo-1000w-60v-20ah-cinza",
+      "sku": "3953",
+      "name": "Scooter elétrica evo 1000w 60v/20ah cinza",
+      "categorySlug": "scooters-eletricas",
+      "shortDescription": "A Scooter Elétrica Evo 1000W 60V 20Ah Preto é a solução ideal para quem busca mobilidade urbana com economia, praticidade e baixo custo por quilômetro rodado.Equipada com motor de 1000W e sistema eletrônico limitador de ",
+      "description": "A Scooter Elétrica Evo 1000W 60V 20Ah Preto é a solução ideal para quem busca mobilidade urbana com economia, praticidade e baixo custo por quilômetro rodado.Equipada com motor de 1000W e sistema eletrônico limitador de velocidade de até 32km/h, ela atende às normas de circulação urbana e oferece condução estável e segura para o dia a dia.Com bateria 60V 20Ah, pneus aro 14 e estrutura reforçada, suporta até 120kg, sendo perfeita para deslocamentos urbanos, trabalho e uso diário.⚙️ Principais Diferenciais✔ Motor elétrico 1000W✔ Velocidade máxima limitada a 32 km/h✔ Bateria 60V 20Ah✔ Display digital✔ Freio dianteiro a disco✔ Freio traseiro a tambor✔ Controle remoto✔ Iluminação dianteira, traseira e lateral✔ Capacidade para até 120kg Sistema ElétricoMotor: 1000WBateria: Chumbo 60V 20AhLimitador eletrônico de velocidadeControle remotoIdeal para quem quer economia de combustível e baixa manutenção. Estrutura e DimensõesLargura: 69 cmDistância entre eixos: 110 cmPneus: Aro 14Peso líquido: 50 kgPeso com embalagem: 56 kgMedidas embalagem: 145 x 35 x 70 cmEstrutura robusta e estável para uso urbano. Sistema de FreiosDianteiro: DiscoTraseiro: TamborFrenagem eficiente e segura para deslocamentos urbanos. Equipamentos InclusosCampainhaSinalização noturna dianteiraSinalização traseiraSinalização lateralDisplay digitalControle remoto Indicado Para✔ Deslocamento urbano✔ Ir ao trabalho✔ Pequenos trajetos diários✔ Economia com combustível✔ Mobilidade prática CapacidadeCarga máxima: 120kg",
+      "priceCents": 9750,
+      "promoPriceCents": null,
+      "costCents": 296999,
+      "supplierReferencePriceCents": 494999,
+      "supplierSourceUrl": "https://www.condorbike.com.br/bicicletas/scooter-eletrica-evo-1000w-60v-20ah-preto",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Evo",
+      "variants": [
+        {
+          "label": "Preto",
+          "color": "Preto"
+        },
+        {
+          "label": "Cinza",
+          "color": "Cinza"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/scooter_eltrica_evo_1000w_60v20ah_cinza_1_20260918144938_5cee928c2d97.jpg",
+          "alt": "Scooter elétrica evo 1000w 60v/20ah cinza",
+          "isPrimary": true
+        }
+      ],
+      "specs": {
+        "powerWatts": 1000,
+        "battery": "60v/20ah",
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": 32,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": 50,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:59.644Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "4e7669cd-2d19-4668-b87f-dae3d30177ff",
+      "slug": "scooter-eletrica-yoyo-racing-n9-1000w-32km-h-bateria-removivel",
+      "sku": "4035",
+      "name": "Scooter Elétrica Yoyo Racing N9 1000w 32km/h Bateria Removível",
+      "categorySlug": "scooters-eletricas",
+      "shortDescription": "Resumo rápidoA Scooter Elétrica Yoyo Racing N9 1000W é uma opção prática para mobilidade urbana, equipada com motor de 1000W, bateria de lítio removível, autonomia informada de até 50 km e velocidade máxima de 32km/h. Co",
+      "description": "Resumo rápidoA Scooter Elétrica Yoyo Racing N9 1000W é uma opção prática para mobilidade urbana, equipada com motor de 1000W, bateria de lítio removível, autonomia informada de até 50 km e velocidade máxima de 32km/h. Conta ainda com chave NFC, baú traseiro com trava e capacidade de até 200 kg.DestaquesMotor elétrico de 1000WPotência máxima informada de até 1.500WVelocidade máxima de 32km/hAutonomia informada de até 50 kmBateria de lítio removívelChave NFC: encoste no painel para ligarFreio a disco dianteiroBaú traseiro com travaChave e alarme com reservaDescrição CompletaA Scooter Elétrica Yoyo Racing N9 combina praticidade, conforto e tecnologia para quem procura uma alternativa elétrica para deslocamentos urbanos. Seu motor possui 1000W de potência nominal, com potência máxima informada de até 1.500W, enquanto a velocidade máxima é de 32km/h.A bateria de lítio é removível, facilitando a recarga e o uso cotidiano. Segundo a ficha fornecida, a N9 oferece autonomia de até 50 km, lembrando que a distância real pode variar conforme peso transportado, terreno, velocidade, condições da bateria e forma de utilização.Um dos diferenciais da Yoyo Racing N9 é a chave NFC: basta aproximá-la/encostá-la no painel para realizar o acionamento da scooter, trazendo mais praticidade para o dia a dia. O modelo também conta com chave convencional e sistema de alarme com reserva.Para segurança, possui freio a disco dianteiro e freio traseiro a cubo. O modelo suporta até 200 kg conforme a ficha fornecida e acompanha baú traseiro com trava, aumentando a praticidade para transportar pequenos objetos.Na Condor Bike, sua loja de bicicleta e mobilidade elétrica, você encontra scooters elétricas para diferentes necessidades de deslocamento urbano.Para quem é / Indicado paraMobilidade urbanaDeslocamentos cotidianosTrajetos de curta e média distânciaQuem procura bateria removívelQuem valoriza praticidade de acionamento por NFCQuem busca scooter elétrica com baúUso recreativo e deslocamentos urbanosEspecificações TécnicasMarca: Yoyo RacingModelo: N9Tipo: Scooter elétricaMotor: 1000WPotência máxima informada: Até 1.500WVelocidade máxima: 32km/hAutonomia informada: Até 50 km*Bateria: LítioBateria removível: SimChave NFC: SimAcionamento NFC: Aproximação/contato da chave no painelChave convencional: SimAlarme: SimFreio dianteiro: DiscoFreio traseiro: CuboBaú traseiro: Incluso, com travaPeso máximo suportado: Até 200 kgCores informadas: Branca, preta e cinza*A autonomia pode variar conforme peso transportado, terreno, velocidade, condições da bateria e forma de utilização.Conteúdo da Caixa1 Scooter Elétrica Yoyo Racing N91 Bateria de lítio removívelChave NFCChave convencional/alarme 1 Baú traseiro com trava Perguntas Frequentes (FAQ)Qual é a velocidade máxima da Yoyo Racing N9?A velocidade máxima informada é de 32km/h.Qual é a potência do motor?O motor possui 1000W, com potência máxima informada de até 1.500W.Qual é a autonomia da N9?A autonomia informada é de até 50 km, podendo variar de acordo com as condições de utilização.A bateria é removível?Sim. A Yoyo Racing N9 possui bateria de lítio removível.Ela possui chave NFC?Sim. Um dos diferenciais da N9 é a chave NFC, que permite ligar a scooter simplesmente aproximando/encostando a chave no painel.Possui freio a disco nas duas rodas?Não. Conforme a ficha fornecida, possui freio a disco dianteiro e freio a cubo traseiro.O baú acompanha a scooter?Sim. A ficha informa baú traseiro com trava.",
+      "priceCents": 9807,
+      "promoPriceCents": null,
+      "costCents": 485946,
+      "supplierReferencePriceCents": 809910,
+      "supplierSourceUrl": "https://www.condorbike.com.br/scooter-eletrica-yoyo-racing-n9-1000w-32kmh-bateria-removivel",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Yoyo",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/scooter_eletrica_yoyo_racing_n9_1000w_32kmh_bateria_removivel_4035_9449_1_20260901174648_68f6a4c8da5e.png",
+          "alt": "Scooter Elétrica Yoyo Racing N9 1000w 32km/h Bateria Removível",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/scooter_eltrica_yoyo_racing_n9_1000w_32kmh_bateria_1_20260901173838_606ddd9e8547.png",
+          "alt": "Scooter Elétrica Yoyo Racing N9 1000w 32km/h Bateria Removível",
+          "isPrimary": false
+        }
+      ],
+      "specs": {
+        "powerWatts": 1000,
+        "battery": null,
+        "declaredRangeKm": 50,
+        "rangeNote": null,
+        "maxSpeedKmh": 32,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:59.774Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "5948a7f7-aa9a-43e4-80c4-6663ddf3317b",
+      "slug": "scooter-eletrica-gts-dongfeng-1000w-aro-14-bateria-48v-20ah",
+      "sku": "4063",
+      "name": "Scooter Elétrica GTS Dongfeng 1000W Aro 14 Bateria 48V 20Ah",
+      "categorySlug": "scooters-eletricas",
+      "shortDescription": "Conheça a scooter elétrica GTS Dongfeng 1000W: bateria 48V 20Ah, aro 14, suspensão e autonomia estimada de até 40 km. Confira na Condor Bike.",
+      "description": "Conheça a scooter elétrica GTS Dongfeng 1000W: bateria 48V 20Ah, aro 14, suspensão e autonomia estimada de até 40 km. Confira na Condor Bike.",
+      "priceCents": 9863,
+      "promoPriceCents": null,
+      "costCents": 257948,
+      "supplierReferencePriceCents": 429914,
+      "supplierSourceUrl": "https://www.condorbike.com.br/scooter-eletrica-gts-dongfeng-1000w-aro-14-48v-20ah",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "GTS",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/scooter_eletrica_1000w_dongfeng_site_4063_9481_1_20261113182902_6222833fdac2.jpg",
+          "alt": "Scooter Elétrica GTS Dongfeng 1000W Aro 14 Bateria 48V 20Ah",
+          "isPrimary": true
+        },
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/scooter_eletrica_1000w_dongfeng_site_1_20261113182906_b66f488b67b2.jpg",
+          "alt": "Scooter Elétrica GTS Dongfeng 1000W Aro 14 Bateria 48V 20Ah",
+          "isPrimary": false
+        }
+      ],
+      "specs": {
+        "powerWatts": 1000,
+        "battery": "48V 20Ah",
+        "declaredRangeKm": 40,
+        "rangeNote": null,
+        "maxSpeedKmh": null,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:59.853Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    },
+    {
+      "id": "1b58ae04-937f-4f09-8c2c-34f842a6f8df",
+      "slug": "scooter-eletrica-evo-pop-800w-aro-14-bateria-de-litio-removivel-48v-20ah-30kg",
+      "sku": "4065",
+      "name": "Scooter Elétrica Evo Pop 800w Aro 14 Bateria de Lítio Removível 48v 20ah 30kg",
+      "categorySlug": "scooters-eletricas",
+      "shortDescription": "Scooter Elétrica Evo Pop 800W com Bateria de Lítio Removível 48V 20Ah PretaA Evo Pop 800W Preta reúne motor elétrico, bateria de lítio removível e suspensão dianteira e traseira em uma scooter compacta para os deslocamen",
+      "description": "Scooter Elétrica Evo Pop 800W com Bateria de Lítio Removível 48V 20Ah PretaA Evo Pop 800W Preta reúne motor elétrico, bateria de lítio removível e suspensão dianteira e traseira em uma scooter compacta para os deslocamentos cotidianos. Com assento acolchoado, acelerador no guidão e cesta frontal, oferece praticidade para passeios e pequenas tarefas do dia a dia.Sua bateria de 48V 20Ah proporciona autonomia estimada de 35 a 40 km por carga, com tempo médio de recarga entre 6 e 8 horas. O modelo conta ainda com rodas aro 14, freio a tambor, retrovisores, iluminação e alarme.Principais diferenciaisMotor elétrico de 800W: condução controlada pelo acelerador no guidão.Bateria de lítio removível: sistema de íon de lítio com tensão de 48V e capacidade de 20Ah.Autonomia estimada de 35 a 40 km: alcance por carga sujeito às condições do percurso e de utilização.Suspensão dianteira e traseira: auxilia na absorção das irregularidades do piso.Assento acolchoado: contribui para o conforto durante os deslocamentos.Cesta frontal: espaço para transportar pequenos objetos.Alarme com dois controles: acompanha dois controles para acionamento do sistema.Carregador bivolt incluso: equipamento para recarga da bateria conforme as orientações do manual.Bateria, autonomia e recargaA Evo Pop utiliza bateria removível de íon de lítio de 48V 20Ah. O tempo médio informado para uma recarga completa é de 6 a 8 horas.A autonomia estimada de 35 a 40 km pode variar conforme o peso transportado, o relevo, a velocidade, a calibragem dos pneus e a forma de condução. Considere essas condições ao planejar seus trajetos.Conforto e equipamentosAs suspensões dianteira e traseira trabalham em conjunto com o assento acolchoado para contribuir com o conforto durante o percurso.O acelerador fica no guidão, junto aos comandos de condução. A scooter também possui cesta frontal, dois retrovisores, iluminação e freio a tambor, reunindo equipamentos úteis para o uso cotidiano.Ficha técnicaCaracterísticaEspecificaçãoMarcaEvoModeloPopCorPretaPotência do motor800WAcionamentoAcelerador no guidãoTecnologia da bateriaíon de lítioTensão da bateria48VCapacidade da bateria20AhBateria removívelSimAutonomia estimada35 a 40 km por cargaVelocidade máxima informadaAté 32 km/hTempo médio de recarga6 a 8 horasRodasAro 14SuspensãoDianteira e traseiraFreioA tamborAssentoAcolchoadoCestaFrontalRetrovisoresDoisIluminaçãoSimAlarmeSim, com dois controlesPeso aproximado da scooter30 kgPeso máximo suportado110 kgCarregadorBivoltCondição de envioSemimontadaGarantia de fábrica3 mesesItens inclusos01 scooter elétrica Evo Pop 800W com bateria de lítio removível 48V 20Ah.01 carregador bivolt.02 retrovisores.02 chaves.02 controles do alarme.01 manual de instruções e montagem.Montagem e cuidados antes do usoA scooter é enviada semimontada. Antes da primeira utilização, é necessário concluir a montagem e conferir os componentes conforme as instruções do manual.As ferramentas de montagem não acompanham o produto.Verifique a fixação dos componentes, o funcionamento dos freios, as condições dos pneus e os comandos elétricos antes de utilizar.Para conservação, evite chuva intensa, áreas alagadas e jatos de água nos componentes elétricos. Siga as orientações do manual para uso, limpeza e recarga. A circulação deve respeitar as regras aplicáveis ao local de uso.Perguntas frequentesA bateria da Evo Pop é removível?Sim. O modelo possui bateria removível de íon de lítio de 48V 20Ah.Qual é a autonomia por carga?A autonomia estimada é de 35 a 40 km. A distância efetiva varia conforme o peso transportado, o terreno e as condições de utilização.Quanto tempo demora para carregar?O tempo médio informado para uma recarga completa é de 6 a 8 horas.O carregador acompanha a scooter?Sim. O produto acompanha um carregador bivolt.Ela possui suspensão nas duas rodas?Sim. A Evo Pop possui suspensão dianteira e traseira.Qual é o peso máximo suportado?O limite informado é de 110 kg.A scooter chega totalmente montada?Não. Ela é enviada ",
+      "priceCents": 9920,
+      "promoPriceCents": null,
+      "costCents": null,
+      "supplierReferencePriceCents": 0,
+      "supplierSourceUrl": "https://www.condorbike.com.br/scooter-eletrica-evo-pop-800w-aro-14-bateria-de-litio-removivel-48v-20ah-preta",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "Evo",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/scooter_eltrica_evo_pop_800w_aro_14_bateria_de_lti_1_20261113184426_faea7c9466ce.jpg",
+          "alt": "Scooter Elétrica Evo Pop 800w Aro 14 Bateria de Lítio Removível 48v 20ah 30kg",
+          "isPrimary": true
+        }
+      ],
+      "specs": {
+        "powerWatts": 800,
+        "battery": "48v 20ah",
+        "declaredRangeKm": null,
+        "rangeNote": null,
+        "maxSpeedKmh": 32,
+        "speedNote": null,
+        "chargingTimeHours": "6 a 8 horas",
+        "weightKg": null,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:45:59.943Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": null
+    },
+    {
+      "id": "4fc01748-51d6-4ccc-895e-8417dae20be2",
+      "slug": "scooter-eletrica-gts-phantom-500w-preta-com-bateria-de-litio-removivel",
+      "sku": "4081",
+      "name": "Scooter Elétrica GTS Phantom 500W Preta com Bateria de Lítio Removível",
+      "categorySlug": "scooters-eletricas",
+      "shortDescription": "Scooter Elétrica GTS Phantom 500W Preta com Bateria de Lítio RemovívelA GTS Phantom 500W Preta combina bateria de lítio removível, suspensão dianteira e traseira e equipamentos para facilitar os deslocamentos do dia a di",
+      "description": "Scooter Elétrica GTS Phantom 500W Preta com Bateria de Lítio RemovívelA GTS Phantom 500W Preta combina bateria de lítio removível, suspensão dianteira e traseira e equipamentos para facilitar os deslocamentos do dia a dia. Seu motor brushless de 500W trabalha com sistema de 48V, oferecendo velocidade máxima informada de até 32 km/h e autonomia estimada de até 35 km por carga.A bateria pode ser retirada e carregada separadamente, uma facilidade para quem mora em apartamento ou guarda a scooter em um local sem tomada próxima. O carregador bivolt automático acompanha o produto.Para o conforto durante os trajetos, a Phantom conta com banco acolchoado, plataforma para apoio dos pés, banco traseiro com encosto e dois amortecedores traseiros. Cesta dianteira, suporte para celular e alarme com controle remoto completam a configuração.Principais diferenciaisMotor brushless de 500W: motorização elétrica com potência nominal de 500W.Bateria de lítio removível: pode ser carregada instalada no veículo ou separadamente.Sistema de 48V e 12Ah: bateria com capacidade energética de 576Wh.Autonomia estimada de até 35 km: alcance sujeito às condições do percurso e de utilização.Suspensão dianteira e traseira: auxilia na absorção das irregularidades do piso, com dois amortecedores na traseira.Banco acolchoado e plataforma para os pés: conjunto voltado ao conforto nos deslocamentos.Cesta e suporte para celular: acessórios inclusos para facilitar a rotina.Alarme com controle remoto: acompanha um controle para acionamento do sistema.Carregador bivolt automático: compatível com tensão de entrada de 100V a 240V.Bateria removível e recargaA bateria de lítio da GTS Phantom possui tensão nominal de 48V, capacidade de 12Ah e energia de 576Wh.A possibilidade de recarregar fora da scooter facilita o uso em locais onde não há tomada próxima ao estacionamento. O tempo informado para uma carga completa é de aproximadamente 6 a 7 horas, utilizando o carregador original fornecido com o produto.A autonomia teórica é de até 35 km por carga. Peso transportado, velocidade, inclinação do percurso, condições do piso e forma de condução influenciam a distância efetivamente percorrida.Conforto e equipamentosA Phantom reúne suspensão dianteira, dois amortecedores traseiros e rodas de 14 polegadas. O banco acolchoado e a plataforma para apoio dos pés complementam o conjunto.O modelo também possui banco traseiro com encosto, cesta dianteira, suporte para celular, dois retrovisores, farol dianteiro e iluminação traseira.Ficha técnicaCaracterísticaEspecificaçãoMarcaGTSModeloPhantomCorPretaTipo de motorBrushlessPotência nominal500WTecnologia da bateriaLítioTensão nominal48VCapacidade da bateria12AhEnergia da bateria576WhBateria removívelSimRecarga fora do veículoSimTempo de carregamento informadoAproximadamente 6 a 7 horasCarregadorBivolt automático, entrada de 100V a 240VVelocidade máxima informadaAté 32 km/hAutonomia teóricaAté 35 km por cargaCapacidade máxima de carga150 kgRodas14 polegadasSuspensãoDianteira e traseiraAmortecedores traseirosDoisBancoAcolchoado, com banco traseiro e encostoApoio para os pésPlataformaIluminaçãoFarol dianteiro e iluminação traseiraRetrovisoresDoisAlarmeCom controle remotoCesta dianteiraInclusaSuporte para celularInclusoComprimento153 cmLargura68 cmAltura102 cmPeso líquido35,3 kgRequer montagemSimGarantia de fábrica informada3 mesesItens inclusos01 scooter elétrica GTS Phantom 500W.01 bateria de lítio removível.01 carregador bivolt.02 chaves.01 controle remoto do alarme.01 saquinho de tecido para guardar as chaves.01 cesta dianteira.01 suporte para celular.02 retrovisores.01 encosto traseiro.01 manual de instruções em português.Montagem e primeiro usoO produto requer montagem e ajustes antes da utilização. Recomendamos que esse serviço seja realizado por profissional qualificado, incluindo a conferência dos freios, das fixações e do sistema elétrico.Leia o manual antes da primeira utilização e siga as orientações de operação, recarga e conserva",
+      "priceCents": 9976,
+      "promoPriceCents": null,
+      "costCents": 188946,
+      "supplierReferencePriceCents": 314910,
+      "supplierSourceUrl": "https://www.condorbike.com.br/scooter-eletrica-gts-phantom-500w-preta-com-bateria-de-litio-removivel",
+      "supplierFulfillment": true,
+      "reviewStatus": "APPROVED",
+      "reviewNotes": "Importado em modo rascunho na Etapa 2. Validar autorização de imagens/descrição, custo de atacado, preço E-MOTION, disponibilidade e garantia antes de publicar.",
+      "installmentsMax": null,
+      "installmentsInterestFree": false,
+      "stockQuantity": null,
+      "availability": "AVAILABLE",
+      "featured": false,
+      "published": true,
+      "dataValidated": true,
+      "manufacturer": "GTS",
+      "variants": [],
+      "images": [
+        {
+          "url": "https://images.tcdn.com.br/img/img_prod/1087855/scooter_eltrica_gts_phantom_500w_preta_com_bateria_1_20261217092336_5b7ee002ff0a.jpg",
+          "alt": "Scooter Elétrica GTS Phantom 500W Preta com Bateria de Lítio Removível",
+          "isPrimary": true
+        }
+      ],
+      "specs": {
+        "powerWatts": 500,
+        "battery": "576Wh",
+        "declaredRangeKm": 35,
+        "rangeNote": null,
+        "maxSpeedKmh": 32,
+        "speedNote": null,
+        "chargingTimeHours": null,
+        "weightKg": 35.3,
+        "dimensionsCm": null,
+        "frameMaterial": null,
+        "brakes": null,
+        "tires": null,
+        "maxLoadKg": null,
+        "warrantySummary": null,
+        "includedAccessories": null,
+        "lithiumShippingRestricted": true,
+        "packageWeightKg": null,
+        "packageDimensionsCm": null
+      },
+      "createdAt": "2026-12-20T19:46:00.022Z",
+      "updatedAt": "2026-12-21T15:25:19.745Z",
+      "supplierDiscountPercent": 40,
+      "costSource": "SUPPLIER_DISCOUNT_ESTIMATE"
+    }
+  ],
+  "banners": [
+    {
+      "id": "banner-hero",
+      "title": "Mobilidade elétrica com clareza e procedimento.",
+      "subtitle": "Bicicletas elétricas selecionadas com especificações verificadas, garantia documentada e envio direto para o Brasil.",
+      "ctaLabel": "Ver bicicletas",
+      "ctaHref": "/catalogo",
+      "imageUrl": "/images/hero-ebike.jpg",
+      "imageAlt": "Bicicleta elétrica E-MOTION em estúdio escuro",
+      "active": true,
+      "position": "HOME_HERO"
+    }
+  ],
+  "coupons": [],
+  "faq": [
+    {
+      "id": "faq-1",
+      "question": "Como funciona a entrega das bicicletas elétricas?",
+      "answer": "Os pedidos são despachados diretamente pelo fornecedor parceiro através de transportadora homologada. O prazo e o valor são calculados para o seu CEP após a integração da transportadora ou confirmação comercial, considerando dimensões, peso e regras de transporte de baterias de lítio.",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "faq-2",
+      "question": "A autonomia e a velocidade máxima são sempre iguais?",
+      "answer": "Não. Os valores exibidos nas páginas de produto seguem as especificações declaradas pelo fabricante e variam conforme peso do condutor, relevo, nível de assistência selecionado, calibração dos pneus, vento e temperatura ambiente.",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "faq-3",
+      "question": "Como funciona a garantia?",
+      "answer": "Cada modelo possui condições específicas de garantia definidas pelo fabricante e detalhadas na página do produto e no documento fiscal de venda. Não publicamos prazos genéricos antes da validação técnica do item.",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "faq-4",
+      "question": "Quais formas de pagamento serão aceitas?",
+      "answer": "O checkout está estruturado para operação com gateway de pagamento brasileiro, sem armazenamento de dados sensíveis de cartão na loja. As condições finais de Pix, boleto e parcelamento serão ativadas assim que o provedor for homologado.",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "faq-5",
+      "question": "Posso tirar dúvidas antes de concluir o pedido?",
+      "answer": "Sim. Utilize o canal de atendimento pelo WhatsApp ou o formulário na página de Contato para confirmar disponibilidade, prazo para o seu CEP e detalhes técnicos antes da compra.",
+      "order": 5,
+      "active": true
+    }
+  ],
+  "institutionalPages": [
+    {
+      "slug": "sobre",
+      "title": "Sobre a E-MOTION",
+      "metaDescription": "Conheça a proposta comercial da E-MOTION e a empresa responsável pela operação.",
+      "sections": [
+        {
+          "heading": "Quem somos",
+          "body": "A E-MOTION é uma operação digital de mobilidade elétrica conduzida pela Leonel Comercio de Bicicletas Eletricas e Acessorios LTDA. Nosso objetivo é oferecer bicicletas elétricas com informações técnicas claras, condições comerciais transparentes e processo de compra direto."
+        },
+        {
+          "heading": "Modelo de operação",
+          "body": "Atuamos em parceria com fornecedor autorizado e transportadora parceira, com envio direto ao endereço do cliente em território nacional, sujeito às restrições logísticas aplicáveis a cada CEP e produto."
+        },
+        {
+          "heading": "Compromisso com dados reais",
+          "body": "Cada ficha técnica, valor, disponibilidade e prazo exibido na loja depende de validação cadastral. Não utilizamos especificações estimadas sem fonte do fabricante nem informações comerciais fictícias."
+        }
+      ],
+      "pendingValidationNote": "Dados cadastrais complementares (CNPJ, inscrição estadual, endereço completo e canais oficiais de atendimento) aguardam inserção final antes da publicação comercial.",
+      "updatedAt": "2026-12-20T19:24:29.694Z"
+    },
+    {
+      "slug": "contato",
+      "title": "Contato",
+      "metaDescription": "Canais de atendimento comercial e suporte da E-MOTION.",
+      "sections": [
+        {
+          "heading": "Atendimento ao cliente",
+          "body": "Para dúvidas sobre modelos, disponibilidade, cálculo de frete ou pedidos já realizados, entre em contato pelos canais oficiais configurados abaixo."
+        },
+        {
+          "heading": "Empresa responsável",
+          "body": "Leonel Comercio de Bicicletas Eletricas e Acessorios LTDA."
+        }
+      ],
+      "pendingValidationNote": "E-mail oficial, telefone, número de WhatsApp comercial e horário de atendimento serão exibidos automaticamente após preenchimento no painel administrativo ou variáveis de ambiente.",
+      "updatedAt": "2026-12-20T19:24:29.694Z"
+    },
+    {
+      "slug": "politica-de-privacidade",
+      "title": "Política de Privacidade",
+      "metaDescription": "Diretrizes de proteção de dados pessoais e conformidade com a LGPD.",
+      "sections": [
+        {
+          "heading": "Coleta e finalidade",
+          "body": "Coletamos apenas os dados necessários para processamento de pedidos, emissão fiscal, entrega, atendimento ao cliente e prevenção a fraudes, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018)."
+        },
+        {
+          "heading": "Dados de pagamento",
+          "body": "A aplicação não armazena números de cartão de crédito, códigos de segurança ou senhas bancárias. As transações financeiras são processadas exclusivamente pelo gateway de pagamento integrado."
+        },
+        {
+          "heading": "Compartilhamento necessário",
+          "body": "Os dados cadastrais e de entrega são compartilhados estritamente com o fornecedor parceiro, a transportadora responsável e o provedor de pagamento para viabilizar o pedido."
+        },
+        {
+          "heading": "Direitos do titular",
+          "body": "O cliente pode solicitar acesso, correção ou exclusão de seus dados pessoais pelos canais oficiais de atendimento, observadas as obrigações legais e fiscais de guarda."
+        }
+      ],
+      "pendingValidationNote": "Inserir canal específico do encarregado de dados (DPO) e revisão jurídica final antes da abertura pública da loja.",
+      "updatedAt": "2026-12-20T19:24:29.694Z"
+    },
+    {
+      "slug": "termos-de-uso",
+      "title": "Termos de Uso",
+      "metaDescription": "Condições gerais de navegação e compra no site da E-MOTION.",
+      "sections": [
+        {
+          "heading": "Objeto",
+          "body": "Estes termos regulam o uso da loja virtual E-MOTION, operada por Leonel Comercio de Bicicletas Eletricas e Acessorios LTDA."
+        },
+        {
+          "heading": "Informações de produtos e preços",
+          "body": "As especificações técnicas são fornecidas com base na documentação oficial de cada fabricante. A disponibilidade e o preço vigentes são confirmados no servidor no momento da criação do pedido."
+        },
+        {
+          "heading": "Validação de pedidos",
+          "body": "Pedidos estão sujeitos à confirmação de pagamento, conferência cadastral e disponibilidade real junto ao fornecedor parceiro."
+        }
+      ],
+      "pendingValidationNote": "Revisão jurídica final e inclusão de foro competente recomendadas antes da entrada em produção.",
+      "updatedAt": "2026-12-20T19:24:29.694Z"
+    },
+    {
+      "slug": "politica-de-entrega",
+      "title": "Política de Entrega",
+      "metaDescription": "Regras logísticas, envio por transportadora parceira e restrições de baterias de lítio.",
+      "sections": [
+        {
+          "heading": "Envio direto",
+          "body": "As bicicletas elétricas são despachadas a partir do centro de distribuição do fornecedor parceiro por meio de transportadora homologada."
+        },
+        {
+          "heading": "Transportadoras previstas",
+          "body": "A arquitetura está preparada para integração com Loggi e, posteriormente, Sedex. A disponibilidade efetiva de cada modalidade depende de validação de peso, dimensões, CEP de destino e regulamentações aplicáveis ao transporte de baterias de lítio."
+        },
+        {
+          "heading": "Rastreamento",
+          "body": "Após o despacho, o código de rastreamento será registrado no pedido e disponibilizado na página de Acompanhar Pedido."
+        }
+      ],
+      "pendingValidationNote": "Tabela final de regiões atendidas, prazos de expedição e políticas de reentrega dependem do contrato ativo com a transportadora.",
+      "updatedAt": "2026-12-20T19:24:29.694Z"
+    },
+    {
+      "slug": "troca-e-devolucao",
+      "title": "Política de Troca e Devolução",
+      "metaDescription": "Diretrizes de arrependimento, troca e devolução conforme o Código de Defesa do Consumidor.",
+      "sections": [
+        {
+          "heading": "Direito de arrependimento",
+          "body": "Em compras realizadas pela internet, o consumidor pode exercer o direito de arrependimento no prazo legal de 7 dias corridos a partir do recebimento, nos termos do artigo 49 do Código de Defesa do Consumidor."
+        },
+        {
+          "heading": "Condições para retorno",
+          "body": "Para viabilizar a devolução ou troca, o produto deve ser preservado com todos os acessórios, manuais, carregador, bateria e nota fiscal, em condições que permitam inspeção técnica."
+        },
+        {
+          "heading": "Avaria no transporte",
+          "body": "Recomenda-se inspecionar a embalagem no ato do recebimento e registrar qualquer avaria aparente antes de assinar o comprovante de entrega, acionando imediatamente o atendimento."
+        }
+      ],
+      "pendingValidationNote": "Fluxo logístico reverso e endereço de retorno aguardam definição junto ao fornecedor parceiro.",
+      "updatedAt": "2026-12-20T19:24:29.694Z"
+    },
+    {
+      "slug": "garantia",
+      "title": "Garantia",
+      "metaDescription": "Informações sobre cobertura e acionamento de garantia das bicicletas elétricas.",
+      "sections": [
+        {
+          "heading": "Garantia legal e contratual",
+          "body": "Todos os produtos comercializados observam a garantia legal prevista no Código de Defesa do Consumidor, além de eventual garantia contratual concedida pelo fabricante."
+        },
+        {
+          "heading": "Itens de cobertura específica",
+          "body": "Quadro, motor, bateria, controlador, carregador e componentes de desgaste natural podem possuir prazos e regras distintas conforme o fabricante. As condições exatas serão exibidas em cada ficha de produto após validação documental."
+        },
+        {
+          "heading": "Acionamento",
+          "body": "Para solicitar análise de garantia, tenha em mãos o número do pedido, nota fiscal e registro fotográfico ou em vídeo da ocorrência."
+        }
+      ],
+      "pendingValidationNote": "Os termos específicos de garantia da linha Condor devem ser anexados assim que recebidos do fornecedor autorizado.",
+      "updatedAt": "2026-12-20T19:24:29.694Z"
+    }
+  ],
+  "orders": [],
+  "auditLogs": [
+    {
+      "id": "3a202769-1de8-45f6-add1-9796751cc065",
+      "at": "2026-12-20T19:46:00.023Z",
+      "actor": "IMPORTER_SCRIPT",
+      "action": "STAGE2_CATALOG_IMPORT",
+      "entity": "PRODUCT",
+      "metadata": {
+        "importedCount": 17,
+        "totalInDb": 23
+      }
+    },
+    {
+      "id": "fe99b70b-fa18-4153-bb5d-9c8a44d213c1",
+      "at": "2026-12-20T19:40:07.953Z",
+      "actor": "IMPORTER_SCRIPT",
+      "action": "SUPPLIER_SAMPLE_IMPORTED",
+      "entity": "PRODUCT",
+      "metadata": {
+        "count": 6,
+        "source": "condorbike.com.br"
+      }
+    },
+    {
+      "id": "e5433848-e05c-4f73-be15-1ae146906dff",
+      "at": "2026-12-20T19:39:35.503Z",
+      "actor": "IMPORTER_SCRIPT",
+      "action": "SUPPLIER_SAMPLE_IMPORTED",
+      "entity": "PRODUCT",
+      "metadata": {
+        "count": 6,
+        "source": "condorbike.com.br"
+      }
+    }
+  ]
+}

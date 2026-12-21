@@ -1,0 +1,115 @@
+// Schema de referência para migração de produção para PostgreSQL.
+// O MVP atual utiliza repositório desacoplado em src/lib/store-db.ts.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum AvailabilityStatus {
+  AVAILABLE
+  OUT_OF_STOCK
+  PENDING_VALIDATION
+  DISCONTINUED
+}
+
+enum OrderStatus {
+  AWAITING_PAYMENT
+  PAYMENT_CONFIRMED
+  PREPARING_DISPATCH
+  SHIPPED
+  DELIVERED
+  CANCELLED
+}
+
+enum PaymentStatus {
+  PENDING
+  PAID
+  FAILED
+  REFUNDED
+}
+
+model Category {
+  id          String    @id @default(cuid())
+  slug        String    @unique
+  name        String
+  description String
+  active      Boolean   @default(true)
+  order       Int       @default(0)
+  products    Product[]
+}
+
+model Product {
+  id                       String             @id @default(cuid())
+  slug                     String             @unique
+  sku                      String             @unique
+  name                     String
+  categoryId               String
+  category                 Category           @relation(fields: [categoryId], references: [id])
+  shortDescription         String
+  description              String
+  priceCents               Int?
+  promoPriceCents          Int?
+  installmentsMax          Int?
+  installmentsInterestFree Boolean            @default(false)
+  stockQuantity            Int?
+  availability             AvailabilityStatus @default(PENDING_VALIDATION)
+  featured                 Boolean            @default(false)
+  published                Boolean            @default(false)
+  dataValidated            Boolean            @default(false)
+  manufacturer             String             @default("Condor")
+  images                   Json
+  specs                    Json
+  createdAt                DateTime           @default(now())
+  updatedAt                DateTime           @updatedAt
+}
+
+model Order {
+  id                   String        @id @default(cuid())
+  orderNumber          String        @unique
+  idempotencyKey       String        @unique
+  status               OrderStatus   @default(AWAITING_PAYMENT)
+  customer             Json
+  shippingAddress      Json
+  items                Json
+  subtotalCents        Int
+  discountCents        Int           @default(0)
+  couponCode           String?
+  shippingCents        Int?
+  shippingCarrier      String?
+  shippingDeadlineDays Int?
+  shippingPendingQuote Boolean       @default(true)
+  totalCents           Int
+  paymentProvider      String?
+  paymentExternalId    String?
+  paymentStatus        PaymentStatus @default(PENDING)
+  trackingCode         String?
+  trackingUrl          String?
+  events               Json
+  createdAt            DateTime      @default(now())
+  updatedAt            DateTime      @updatedAt
+}
+
+model Coupon {
+  id            String    @id @default(cuid())
+  code          String    @unique
+  type          String
+  value         Int
+  minOrderCents Int?
+  active        Boolean   @default(true)
+  expiresAt     DateTime?
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  at        DateTime @default(now())
+  actor     String
+  action    String
+  entity    String
+  entityId  String?
+  metadata  Json?
+}
