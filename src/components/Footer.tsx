@@ -12,7 +12,7 @@ interface FooterProps {
 export function Footer({ logoLightSrc, company, whatsappHref }: FooterProps) {
   const year = new Date().getFullYear();
   const instagramHref: string | null = null;
-  const reclameAquiHref = "https://www.reclameaqui.com.br/empresa/leonel-negocios-e-distribuicoes/";
+  const reclameAquiHref = "https://www.reclameaqui.com.br/empresa/inow-bicicletas-eletricas/";
 
   return (
     <footer className="bg-[#0a0a0a] text-neutral-300 border-t border-white/10 mt-auto">
@@ -164,14 +164,14 @@ export function Footer({ logoLightSrc, company, whatsappHref }: FooterProps) {
                     rel="noopener noreferrer"
                     aria-label="Acessar perfil da E-MOTION no Reclame Aqui"
                     title="Reclame Aqui"
-                    className="inline-flex h-10 max-w-[150px] items-center justify-center rounded-md border border-white/15 bg-white px-1.5 py-1 transition-opacity hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0066ff]"
+                    className="inline-flex h-10 w-[58px] shrink-0 items-center justify-center rounded-full border border-white/15 bg-white p-1.5 transition-opacity hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0066ff] sm:w-[62px]"
                   >
                     <img
                       src="/images/reclame-aqui-logo.png"
                       alt="Reclame Aqui"
                       width={695}
                       height={286}
-                      className="h-full w-auto max-w-full object-contain"
+                      className="h-auto w-full max-w-full object-contain"
                       loading="lazy"
                     />
                   </a>
