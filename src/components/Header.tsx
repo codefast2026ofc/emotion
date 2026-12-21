@@ -15,7 +15,7 @@ const NAV_LINKS = [
   { href: "/catalogo", label: "Bicicletas" },
   { href: "/catalogo?categoria=urbanas", label: "Urbanas" },
   { href: "/catalogo?categoria=dobraveis", label: "Dobráveis" },
-  { href: "/acompanhar-pedido", label: "Rastrear pedido" },
+  { href: "/pedidos", label: "Meus pedidos" },
   { href: "/sobre", label: "Sobre" },
   { href: "/contato", label: "Contato" },
 ];
@@ -88,10 +88,10 @@ export function Header({ logoLightSrc }: HeaderProps) {
           </button>
 
           <Link
-            href="/admin"
+            href="/pedidos"
             className="inline-flex items-center justify-center w-10 h-10 rounded-md text-neutral-200 hover:text-white hover:bg-white/10 transition-colors"
-            aria-label="Acesso administrativo"
-            title="Administração"
+            aria-label="Acessar conta e pedidos"
+            title="Minha conta e pedidos"
           >
             <User size={19} strokeWidth={1.75} />
           </Link>
