@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useMemo, useState } from "react";
+import QRCode from "qrcode";
 import Link from "next/link";
 import { CreditCard, MessageCircle, Plus, QrCode, ShieldAlert } from "lucide-react";
 import { useCart } from "@/components/CartProvider";
@@ -145,6 +146,30 @@ export default function CheckoutPage() {
   const [orderDone, setOrderDone] = useState<OrderResponse | null>(null);
   const [copiedPix, setCopiedPix] = useState(false);
   const [pixConfirmed, setPixConfirmed] = useState(false);
+  const [generatedPixQr, setGeneratedPixQr] = useState<string | null>(null);
+
+  useEffect(() => {
+    const copyPaste = orderDone?.payment.pixCopyPaste;
+    if (!copyPaste || orderDone?.payment.pixQrCode) {
+      setGeneratedPixQr(null);
+      return;
+    }
+    let cancelled = false;
+    QRCode.toDataURL(copyPaste, {
+      errorCorrectionLevel: "M",
+      margin: 2,
+      width: 512,
+    })
+      .then((dataUrl) => {
+        if (!cancelled) setGeneratedPixQr(dataUrl);
+      })
+      .catch(() => {
+        if (!cancelled) setGeneratedPixQr(null);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [orderDone?.payment.pixCopyPaste, orderDone?.payment.pixQrCode]);
 
   useEffect(() => {
     if (!orderDone || pixConfirmed || orderDone.payment.status !== "CREATED") {
@@ -225,6 +250,9 @@ export default function CheckoutPage() {
   }
 
   if (orderDone) {
+    const pixQrImage = orderDone.payment.pixQrCode
+      ? pixImageSource(orderDone.payment.pixQrCode)
+      : generatedPixQr;
     return (
       <div className="bg-white py-14">
         <div className="container-emotion max-w-2xl">
@@ -275,11 +303,11 @@ export default function CheckoutPage() {
                 <p className="text-xs font-semibold uppercase tracking-wider text-[#0a0a0a]">
                   Pague com Pix
                 </p>
-                {orderDone.payment.pixQrCode && (
+                {pixQrImage && (
                   <div className="flex justify-center px-2">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src={pixImageSource(orderDone.payment.pixQrCode)}
+                      src={pixQrImage}
                       alt="QR Code Pix"
                       className="w-48 h-48 sm:w-56 sm:h-56 max-w-full aspect-square object-contain bg-white p-2 rounded border border-[#e4e7ec]"
                     />

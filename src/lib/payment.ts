@@ -24,22 +24,80 @@ function firstString(...values: unknown[]): string | null {
   return null;
 }
 
+function isPixPayload(value: string): boolean {
+  const compact = normalizePixPayload(value);
+  return /^000201/.test(compact) && /6304[0-9A-F]{4}$/i.test(compact);
+}
+
+function normalizePixPayload(value: string): string {
+  return value.trim().replace(/\s+/g, "");
+}
+
+function isImageValue(value: string): boolean {
+  return /^(data:image\/|https?:\/\/)/i.test(value.trim());
+}
+
 function extractPix(data: unknown) {
   const root = record(data);
   const payload = record(root?.data) ?? root;
   const payment = record(payload?.payment) ?? payload;
   const pix = record(payment?.pix) ?? record(payload?.pix) ?? payment;
   const qr = record(pix?.qrCode) ?? record(pix?.qrcode) ?? record(pix?.qr_code);
-  const copyPaste = firstString(
+  const directCopyPaste = firstString(
     pix?.copyPaste, pix?.copy_paste, pix?.emv, pix?.brCode, pix?.brcode,
     pix?.payload, pix?.qrCodeText, pix?.qrcode, pix?.qrCode,
     qr?.text, qr?.payload, qr?.copyPaste, qr?.emv,
     payment?.pixCode, payload?.pixCode, payload?.copyPaste, payload?.emv
   );
+  const nestedCopyPaste: string[] = [];
+  const nestedQrImages: string[] = [];
+  const visited = new Set<object>();
+  const visit = (value: unknown, path: string, depth: number) => {
+    if (depth > 8 || !value || typeof value !== "object" || visited.has(value)) return;
+    visited.add(value);
+    if (Array.isArray(value)) {
+      value.forEach((item, index) => visit(item, `${path}.${index}`, depth + 1));
+      return;
+    }
+    for (const [key, child] of Object.entries(value)) {
+      const normalizedKey = key.toLowerCase().replace(/[^a-z0-9]/g, "");
+      const childPath = `${path}.${key}`.toLowerCase();
+      if (typeof child === "string" && child.trim()) {
+        const candidate = child.trim();
+        if (isPixPayload(candidate)) nestedCopyPaste.push(normalizePixPayload(candidate));
+        if (
+          /(qrcode|qrimage|qrbase64|encodedimage)/.test(normalizedKey) &&
+          !isPixPayload(candidate)
+        ) {
+          nestedQrImages.push(candidate);
+        }
+        if (
+          /(copypaste|copyandpaste|pixcode|pixpayload|brcode|emv|qrcodetext|qrcodepayload|pixcopiaecola)/.test(normalizedKey) &&
+          !isImageValue(candidate) &&
+          !isPixPayload(candidate)
+        ) {
+          nestedCopyPaste.push(candidate);
+        }
+        if (
+          /(^|\.)(pix|qr|qrcode)(\.|$)/.test(childPath) &&
+          /(image|base64|url)/.test(normalizedKey) &&
+          !isPixPayload(candidate)
+        ) {
+          nestedQrImages.push(candidate);
+        }
+      } else {
+        visit(child, childPath, depth + 1);
+      }
+    }
+  };
+  visit(data, "", 0);
+  const copyPaste = directCopyPaste && !isImageValue(directCopyPaste)
+    ? directCopyPaste
+    : firstString(...nestedCopyPaste);
   const qrValue = pix?.qrcodeImage ?? pix?.qrCodeImage ?? pix?.qrCodeBase64 ??
     pix?.image ?? pix?.imageUrl ?? pix?.qr_code_url ?? pix?.qrCodeUrl ??
-    qr?.base64 ?? qr?.image ?? qr?.url ?? qr?.encodedImage;
-  const pixQrCode = typeof qrValue === "string" && qrValue.trim()
+    qr?.base64 ?? qr?.image ?? qr?.url ?? qr?.encodedImage ?? firstString(...nestedQrImages);
+  const pixQrCode = typeof qrValue === "string" && qrValue.trim() && !isPixPayload(qrValue)
     ? qrValue.trim()
     : null;
   const externalId = firstString(payment?.id, payload?.id, root?.id, root?.paymentId, payload?.paymentId);
