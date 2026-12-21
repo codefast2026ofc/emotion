@@ -12,7 +12,7 @@ interface FooterProps {
 export function Footer({ logoLightSrc, company, whatsappHref }: FooterProps) {
   const year = new Date().getFullYear();
   const instagramHref: string | null = null;
-  const ra1000Href: string | null = null;
+  const reclameAquiHref = "https://www.reclameaqui.com.br/empresa/leonel-negocios-e-distribuicoes/";
 
   return (
     <footer className="bg-[#0a0a0a] text-neutral-300 border-t border-white/10 mt-auto">
@@ -158,13 +158,23 @@ export function Footer({ logoLightSrc, company, whatsappHref }: FooterProps) {
                       <circle cx="17.5" cy="6.7" r="1" fill="currentColor" stroke="none" />
                     </svg>
                   </SocialIconLink>
-                  <SocialIconLink href={ra1000Href} label="RA1000" className="hover:bg-white/10 hover:text-white">
-                    <svg viewBox="0 0 40 40" fill="none" aria-hidden="true" className="h-6 w-6">
-                      <path d="M20 2.8 24.2 5l4.7-.3 2.5 4 4.4 1.8.3 4.7 2.5 4-2.5 4-.3 4.7-4.4 1.8-2.5 4-4.7-.3-4.2 2.2-4.2-2.2-4.7.3-2.5-4-4.4-1.8-.3-4.7-2.5-4 2.5-4 .3-4.7 4.4-1.8 2.5-4 4.7.3L20 2.8Z" fill="currentColor" opacity=".18" />
-                      <text x="20" y="23" textAnchor="middle" fill="currentColor" fontSize="9" fontWeight="800" fontFamily="Arial, sans-serif">RA</text>
-                      <text x="20" y="30" textAnchor="middle" fill="currentColor" fontSize="8" fontWeight="800" fontFamily="Arial, sans-serif">1000</text>
-                    </svg>
-                  </SocialIconLink>
+                  <a
+                    href={reclameAquiHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Acessar perfil da E-MOTION no Reclame Aqui"
+                    title="Reclame Aqui"
+                    className="inline-flex h-10 max-w-[150px] items-center justify-center rounded-md border border-white/15 bg-white px-1.5 py-1 transition-opacity hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0066ff]"
+                  >
+                    <img
+                      src="/images/reclame-aqui-logo.png"
+                      alt="Reclame Aqui"
+                      width={695}
+                      height={286}
+                      className="h-full w-auto max-w-full object-contain"
+                      loading="lazy"
+                    />
+                  </a>
                 </div>
               </div>
             </div>
